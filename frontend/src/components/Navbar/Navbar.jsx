@@ -36,7 +36,7 @@ const Navbar = () => {
         <div className="container top-bar-container">
           <div className="top-bar-item">
             <Globe size={13} />
-            <span>526 K, Barra Vishwa Bank, Kanpur — Masterbatch R&amp;D &amp; Colour Specialists</span>
+            <span>Masterbatch R&amp;D, Colour Specialists &amp; R&amp;D Man Power</span>
           </div>
           <div className="top-bar-item flex-right">
             <Award size={13} color="var(--accent-primary)" />
@@ -83,7 +83,7 @@ const Navbar = () => {
                   <div className="mega-grid">
                     <div className="mega-col intro-col">
                       <span className="mega-col-title">MD Tech Masterbatches</span>
-                      <p className="mega-col-desc">Explore our custom plastic color masterbatches, filler masterbatches, engineering compounds, raw materials, and contract color mixing (theka).</p>
+                      <p className="mega-col-desc">Explore our custom plastic color masterbatches, filler masterbatches, engineering compounds, raw materials, and R&amp;D Man Power.</p>
                       <Link to="/products" className="btn btn-primary mega-cta-btn" onClick={() => setShowMegaMenu(false)}>View Full Catalog</Link>
                     </div>
                     <div className="mega-col links-col">
@@ -120,8 +120,8 @@ const Navbar = () => {
                         <Link to="/products?category=contract" className="mega-link-item" onClick={() => setShowMegaMenu(false)}>
                           <span className="badge-dot color-black"></span>
                           <div>
-                            <span className="mega-link-name">Contract Mixing (Theka)</span>
-                            <span className="mega-link-sub">On-site ready mix colour work</span>
+                            <span className="mega-link-name">R&amp;D Man Power</span>
+                            <span className="mega-link-sub">Skilled on-site R&amp;D &amp; colour team</span>
                           </div>
                         </Link>
                         <Link to="/products?category=raw_material" className="mega-link-item" onClick={() => setShowMegaMenu(false)}>

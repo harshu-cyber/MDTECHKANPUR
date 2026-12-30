@@ -24,7 +24,7 @@ const FounderPage = () => {
     <div className="founder-page-wrapper ani-fade-in">
       <SEO 
         title="Founder & Leadership | MD TechKanpur"
-        description="Meet Ajay Kumar Srivastava, Founder of MD TechKanpur. Specialist in plastic color masterbatches, engineering compounds, rubber colours, and contract color mixing (theka) in Northern India."
+        description="Meet Ajay Kumar Srivastava, Founder of MD TechKanpur. Specialist in plastic color masterbatches, engineering compounds, rubber colours, and R&D Man Power in Northern India."
       />
       {/* 1. Executive Hero Header */}
       <section className="founder-hero-section">
@@ -32,7 +32,7 @@ const FounderPage = () => {
           <span className="section-subtitle">Leadership & Vision</span>
           <h1 className="founder-hero-title">Our Founder's Vision</h1>
           <p className="founder-hero-desc">
-            Driving colour innovation, operational sincerity, and trusted B2B polymer partnerships across Kanpur and Northern India.
+            Driving colour innovation, operational sincerity, and trusted B2B polymer partnerships across Northern India.
           </p>
         </div>
       </section>
@@ -83,18 +83,18 @@ const FounderPage = () => {
               <h2 className="founder-message-heading">Sincerity, Quality &amp; Unmatched Reliability</h2>
 
               <div className="executive-quote">
-                "Our industrial partners do not just order masterbatches; they invest in shade consistency, reliable dispersion, and operational trust. At MD TechKanpur, every colour development, filler blend, and contract mixing batch is delivered with complete sincerity."
+                "Our industrial partners do not just order masterbatches; they invest in shade consistency, reliable dispersion, and operational trust. At MD TechKanpur, every colour development, filler blend, and R&amp;D Man Power assignment is delivered with complete sincerity."
               </div>
 
               <div className="founder-narrative">
                 <p>
-                  Established and led by <strong>Ajay Kumar Srivastava</strong>, MD TechKanpur represents a commitment to colour precision and transparent B2B partnership. With over 17 years of extensive business development, leadership, and customer relationship experience in the industrial hub of Kanpur, Ajay has built MD TechKanpur on the foundation of practical polymer expertise and genuine, timely delivery.
+                  Established and led by <strong>Ajay Kumar Srivastava</strong>, MD TechKanpur represents a commitment to colour precision and transparent B2B partnership. With over 17 years of extensive business development, leadership, and customer relationship experience, Ajay has built MD TechKanpur on the foundation of practical polymer expertise and genuine, timely delivery.
                 </p>
                 <p>
                   Having graduated from the prestigious <strong>CSJM University, Kanpur</strong>, Ajay has dedicated his professional career to serving regional plastic converters with strong client relationships, logistics reliability, and honest business standards.
                 </p>
                 <p>
-                  Under his leadership, MD TechKanpur specializes in Plastic Color Masterbatches, Filler Masterbatches, Engineering Color Compounds, Rubber &amp; Toy Colours, Raw Material Granules, and on-site contract color mixing (theka) — serving clients across Northern India with unmatched speed and consistency.
+                  Under his leadership, MD TechKanpur specializes in Plastic Color Masterbatches, Filler Masterbatches, Engineering Color Compounds, Rubber &amp; Toy Colours, Raw Material Granules, and skilled on-site R&amp;D Man Power — serving clients across India with unmatched speed and consistency.
                 </p>
               </div>
             </div>
@@ -112,7 +112,7 @@ const FounderPage = () => {
                   <span className="timeline-year">2022 – Present</span>
                   <h4 className="timeline-title">Founding MD TechKanpur</h4>
                   <p className="timeline-desc">
-                    Established MD TechKanpur as a trusted single-point hub for Plastic Color Masterbatches, Filler Masterbatches, Engineering Compounds, Rubber Colours, raw materials, and contract color mixing (theka) across Northern India.
+                    Established MD TechKanpur as a trusted single-point hub for Plastic Color Masterbatches, Filler Masterbatches, Engineering Compounds, Rubber Colours, raw materials, and R&amp;D Man Power across India.
                   </p>
                 </div>
 
@@ -170,7 +170,7 @@ const FounderPage = () => {
               </div>
               <h3 className="value-title">Sincerity &amp; Honesty</h3>
               <p className="value-desc">
-                Believing that trust is the ultimate B2B currency. We guarantee absolute transparency in pricing, colour quality, and contract mixing terms.
+                Believing that trust is the ultimate B2B currency. We guarantee absolute transparency in pricing, colour quality, and R&amp;D Man Power terms.
               </p>
             </div>
 
@@ -215,7 +215,7 @@ const FounderPage = () => {
         <div className="container">
           <div className="section-header">
             <span className="section-subtitle">Industrial Operations</span>
-            <h2 className="section-title">Our Specializations &amp; Contract Work</h2>
+            <h2 className="section-title">Our Specializations &amp; R&amp;D Man Power</h2>
             <p className="section-desc">
               Running Plastic Masterbatch and Injection Moulding machines safely and efficiently through our skilled technical team — delivering new colour development tailored to live market demand.
             </p>
@@ -274,17 +274,17 @@ const FounderPage = () => {
               </ul>
             </div>
 
-            {/* Right Block: Factory Specializations & Contract Services */}
+            {/* Right Block: Factory Specializations & R&D Man Power */}
             <div className="spec-block glass-panel" style={{ padding: '2.5rem' }}>
               <h3 className="spec-block-title">
                 <Factory size={26} />
-                Factory Contract &amp; Operations
+                R&amp;D Man Power &amp; Factory Support
               </h3>
               <p className="spec-paragraph">
-                We are specialists in running plastic processing machinery at customer factories on a contract basis. Our skilled team operates Injection Moulding and Masterbatch machines safely, ensuring consistent quality output across production shifts.
+                We provide skilled R&amp;D Man Power to support plastic processing units directly on the factory floor. Our trained technical team operates Injection Moulding and Masterbatch lines safely, ensuring consistent quality output across production shifts.
               </p>
               <div className="hindi-quote">
-                सभी फैक्ट्रियों में ठेके पर Ready Mix Colour का काम करते हैं
+                सभी फैक्ट्रियों के लिए कुशल R&amp;D Man Power एवं Ready Mix Colour सहायता
               </div>
               <ul className="spec-list">
                 <li className="spec-list-item">
@@ -319,7 +319,7 @@ const FounderPage = () => {
                   <CheckCircle2 size={16} />
                   <div>
                     <span className="spec-category-tag">Ready Mix Colour</span>
-                    <span className="spec-category-desc">On-site contract colour blending for any factory requirement</span>
+                    <span className="spec-category-desc">On-site R&amp;D Man Power &amp; colour blending support for any factory requirement</span>
                   </div>
                 </li>
                 <li className="spec-list-item">
@@ -345,12 +345,12 @@ const FounderPage = () => {
             </div>
             <h2 className="cta-box-title">Direct Consultation with the Founder</h2>
             <p className="cta-box-desc">
-              Have questions regarding plastic color masterbatches, filler masterbatches, engineering compounds, raw materials, or contract color mixing (theka)? Discuss your B2B needs directly with Ajay Kumar Srivastava.
+              Have questions regarding plastic color masterbatches, filler masterbatches, engineering compounds, raw materials, or R&amp;D Man Power? Discuss your B2B needs directly with Ajay Kumar Srivastava.
             </p>
 
             <div className="cta-btn-group">
               <a
-                href="https://wa.me/917499645819?text=Hello%20Ajay%20ji%2C%20I%20want%20to%20discuss%20masterbatch%20colours%20or%20contract%20color%20mixing%20for%20my%20factory."
+                href="https://wa.me/917499645819?text=Hello%20Ajay%20ji%2C%20I%20want%20to%20discuss%20masterbatch%20colours%20or%20R%26D%20Man%20Power%20for%20my%20factory."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn btn-primary"

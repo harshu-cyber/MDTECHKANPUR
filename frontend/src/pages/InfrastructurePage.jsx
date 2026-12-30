@@ -25,7 +25,7 @@ const facilities = [
       'Polymer Grades: PP (Homo & Co), LDPE, LLDPE, HDPE, ABS, PET & EVA',
       'Packaging: Moisture-proof 25 kg laminated sacks & bulk lot storage',
       'Storage Standards: Clean, dry, segregated racking to avoid contamination',
-      'Dispatch: Reliable turnaround across Kanpur and Northern India'
+      'Dispatch: Reliable turnaround across Northern India'
     ],
     desc: 'We maintain organized, moisture-protected stock of standard carrier resins, filler masterbatches, and repeat customer shades to ensure steady supply without production delays.',
     icon: Package
@@ -58,15 +58,15 @@ const facilities = [
   },
   {
     id: 'contract-operations-desk',
-    name: 'Contract Colour Mixing (Theka) Coordination',
+    name: 'R&D Man Power Coordination',
     specs: [
-      'Operating Model: On-site Ready Mix Colour work at customer factories',
+      'Operating Model: On-site R&D Man Power & Ready Mix Colour support at customer factories',
       'Skilled Team: Trained colour specialists supervising shift-wise mixing',
       'Consistency Focus: Shade tracking across bulk runs and repeat batches',
       'Applications: Household, Houseware, Thermoware, Rubber & Packaging units',
       'Support: Direct coordination with MD TechKanpur leadership'
     ],
-    desc: 'Our contract operations desk manages on-site Ready Mix Colour teams deployed across client factories — ensuring steady output, accurate shade matching, and disciplined handling.',
+    desc: 'Our R&D operations desk manages skilled R&D Man Power teams deployed across client factories — ensuring steady output, accurate shade matching, and disciplined handling.',
     icon: ShieldCheck
   }
 ];
@@ -76,7 +76,7 @@ const InfrastructurePage = () => {
     <div className="infrastructure-page-wrapper ani-fade-in">
       <SEO 
         title="R&D & Quality Infrastructure | MD TechKanpur"
-        description="Explore MD TechKanpur's colour matching lab, dispersion testing, thermal QC, and raw material warehousing supporting masterbatches and contract color mixing (theka) in Kanpur."
+        description="Explore MD TechKanpur's colour matching lab, dispersion testing, thermal QC, and raw material warehousing supporting masterbatches and R&D Man Power."
       />
 
       {/* Hero */}
@@ -85,7 +85,7 @@ const InfrastructurePage = () => {
           <span className="section-subtitle">R&amp;D &amp; Quality Capabilities</span>
           <h1 className="infra-hero-title">Colour Lab &amp; Quality Infrastructure</h1>
           <p className="infra-hero-desc">
-            From custom shade development and dispersion validation to moisture-controlled raw material storage and contract mixing coordination — built for consistent polymer colour performance.
+            From custom shade development and dispersion validation to moisture-controlled raw material storage and R&amp;D Man Power coordination — built for consistent polymer colour performance.
           </p>
         </div>
       </section>
@@ -119,7 +119,7 @@ const InfrastructurePage = () => {
             <span className="section-subtitle">Capabilities &amp; Facilities</span>
             <h2 className="section-title">R&amp;D &amp; Quality Control Setup</h2>
             <p className="section-desc">
-              Dedicated colour matching, formulation testing, storage discipline, and on-site contract mixing coordination to support plastic and rubber manufacturers across Northern India.
+              Dedicated colour matching, formulation testing, storage discipline, and on-site R&amp;D Man Power coordination to support plastic and rubber manufacturers across Northern India.
             </p>
           </div>
 

@@ -30,7 +30,7 @@ const ProductsPage = () => {
     { id: 'filler_mb', label: 'Filler MB' },
     { id: 'engineering', label: 'Engineering' },
     { id: 'specialty', label: 'Specialty & Rubber' },
-    { id: 'contract', label: 'Contract (Theka)' },
+    { id: 'contract', label: 'R&D Man Power' },
     { id: 'raw_material', label: 'Raw Materials' },
     { id: 'machinery', label: 'Machines We Use' },
   ];
@@ -48,7 +48,7 @@ const ProductsPage = () => {
     <div className="products-page-wrapper ani-fade-in">
       <SEO 
         title="Our Products & Equipment | MD TechKanpur"
-        description="Browse our masterbatches, engineering compounds, rubber colours, raw materials, contract color mixing (theka), and the plastic processing machines we operate in Kanpur."
+        description="Browse our masterbatches, engineering compounds, rubber colours, raw materials, R&D Man Power, and the plastic processing machines we operate."
       />
 
       {/* Page Header */}
@@ -58,7 +58,7 @@ const ProductsPage = () => {
           <h1 className="products-hero-title">Masterbatch Solutions &amp; Equipment We Use</h1>
           <p className="products-hero-desc">
             Explore our plastic color masterbatches, filler masterbatches, engineering compounds, raw materials,
-            and contract color mixing (theka) — alongside the processing machines we operate (for use only, not for sale).
+            and R&amp;D Man Power — alongside the processing machines we operate (for use only, not for sale).
           </p>
 
           {/* Search Bar */}

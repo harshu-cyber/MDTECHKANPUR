@@ -8,7 +8,7 @@ const AboutPage = () => {
     <div className="about-page-wrapper ani-fade-in">
       <SEO 
         title="About Us | MD TechKanpur"
-        description="Learn about MD TechKanpur, Kanpur's trusted Plastic Color Masterbatch R&D, Engineering Compounds, Raw Material supplier, and Contract Color Mixing (Theka) partner."
+        description="Learn about MD TechKanpur, your trusted Plastic Color Masterbatch R&D, Engineering Compounds, Raw Material supplier, and R&D Man Power partner."
       />
       {/* 1. Page Header Hero */}
       <section className="about-hero-section">
@@ -16,7 +16,7 @@ const AboutPage = () => {
           <span className="section-subtitle">Corporate Profile</span>
           <h1 className="about-hero-title">MD TechKanpur</h1>
           <p className="about-hero-desc">
-            For over 20 years of combined polymer expertise, we have been delivering colour masterbatch R&amp;D, engineering compounds, raw materials, and contract color mixing (theka) across Kanpur and Northern India.
+            For over 20 years of combined polymer expertise, we have been delivering colour masterbatch R&amp;D, engineering compounds, raw materials, and skilled R&amp;D Man Power across India.
           </p>
         </div>
       </section>
@@ -30,7 +30,7 @@ const AboutPage = () => {
               MD TechKanpur was established with a singular mission: to elevate the colour consistency, finish quality, and cost efficiency of plastic and rubber manufacturers through dedicated Masterbatch R&amp;D, engineering colour compounds, and dependable raw material supply.
             </p>
             <p className="about-paragraph">
-              Operating from Kanpur, Uttar Pradesh, we serve Household, Houseware, Thermoware, Tarpaulin, Raffia, Footwear, Toy, and Engineering plastic units. Alongside custom colour development, our skilled team executes on-site contract color mixing (theka) for consistent Ready Mix Colour output.
+              We serve Household, Houseware, Thermoware, Tarpaulin, Raffia, Footwear, Toy, and Engineering plastic units across India. Alongside custom colour development, our skilled team provides on-site R&amp;D Man Power for consistent Ready Mix Colour output.
             </p>
             
             {/* Executive Quote */}
@@ -94,8 +94,8 @@ const AboutPage = () => {
 
             <div className="pillar-card glass-panel">
               <div className="pillar-icon"><Zap size={24} /></div>
-              <h3 className="pillar-title">Contract Mixing (Theka)</h3>
-              <p className="pillar-desc">Skilled on-site Ready Mix Colour teams supporting factories with steady shift-wise quality and smooth shade transitions.</p>
+              <h3 className="pillar-title">R&amp;D Man Power</h3>
+              <p className="pillar-desc">Skilled on-site R&amp;D manpower supporting factories with steady shift-wise quality, colour matching, and smooth shade transitions.</p>
             </div>
 
             <div className="pillar-card glass-panel">

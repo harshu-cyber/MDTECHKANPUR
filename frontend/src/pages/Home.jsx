@@ -56,9 +56,9 @@ const services = [
   {
     id: 3,
     icon: <Factory size={32} />,
-    title: 'Contract Color Mixing (Theka)',
-    desc: 'Skilled on-site team delivering Ready Mix Colour and contract colour blending directly at customer factories.',
-    tag: 'CONTRACT',
+    title: 'R&D Man Power',
+    desc: 'Skilled on-site R&D manpower providing Ready Mix Colour development and technical support directly at customer factories.',
+    tag: 'R&D TEAM',
     color: '#a07c10',
   },
   {
@@ -112,7 +112,7 @@ const testimonials = [
     name: 'Priya Textiles',
     company: 'Priya Poly Films, UP',
     rating: 5,
-    quote: 'We rely on MD TechKanpur for Ready Mix Colour contract work (theka) at our factory. Consistent quality and smooth coordination across every shift.',
+    quote: 'We rely on MD TechKanpur for R&D Man Power and Ready Mix Colour support at our factory. Consistent quality and smooth coordination across every shift.',
   },
 ];
 
@@ -182,7 +182,7 @@ const Home = () => {
     <div className="home-page-wrapper">
       <SEO 
         title="MD TechKanpur | Premium Polymer Masterbatch R&D"
-        description="Your trusted partner for Plastic Color Masterbatch, Filler Masterbatch, Engineering Compounds, Rubber Colours, Raw Materials, and Contract Color Mixing (Theka) in Kanpur."
+        description="Your trusted partner for Plastic Color Masterbatch, Filler Masterbatch, Engineering Compounds, Rubber Colours, Raw Materials, and R&D Man Power."
       />
 
       {/* ═══════════════════════════════════════
@@ -198,7 +198,7 @@ const Home = () => {
             {/* Badge */}
             <div className="hero-badge">
               <span className="badge-dot-pulse" />
-              <span>Kanpur's Trusted Masterbatch &amp; Colour Specialist</span>
+              <span>Trusted Masterbatch &amp; Colour Specialist</span>
             </div>
 
             <h1 className="hero-main-title">
@@ -207,8 +207,8 @@ const Home = () => {
             </h1>
 
             <p className="hero-description">
-              Your trusted partner for <strong>Plastic Color Masterbatch, Filler Masterbatch, Engineering Compounds, Rubber Colours, Multilayer, and Plastic Additives</strong> in Kanpur.
-              Custom Shade R&amp;D · Raw Materials · Contract Color Mixing (Theka).
+              Your trusted partner for <strong>Plastic Color Masterbatch, Filler Masterbatch, Engineering Compounds, Rubber Colours, Multilayer, and Plastic Additives</strong>.
+              Custom Shade R&amp;D · Raw Materials · R&amp;D Man Power.
             </p>
 
             <div className="hero-actions">
@@ -239,7 +239,7 @@ const Home = () => {
               <h3 className="info-card-title">Masterbatch R&amp;D &amp; Colour Solutions</h3>
               <p className="info-card-sub">for Plastic &amp; Rubber Industries</p>
               <div className="info-services-list">
-                {['Color & Filler Masterbatch', 'Engineering Compounds', 'Contract Mixing (Theka)', 'Raw Material Supply'].map((s, i) => (
+                {['Color & Filler Masterbatch', 'Engineering Compounds', 'R&D Man Power', 'Raw Material Supply'].map((s, i) => (
                   <div key={i} className="info-service-row">
                     <ChevronRight size={14} className="info-chevron" />
                     <span>{s}</span>
@@ -301,8 +301,8 @@ const Home = () => {
             <span className="section-subtitle">What We Do</span>
             <h2 className="section-title">Our Core Offerings</h2>
             <p className="section-desc">
-              From custom masterbatch R&amp;D and raw material supply to contract color mixing (theka) — MD TechKanpur
-              is your trusted polymer colour partner in Kanpur &amp; beyond.
+              From custom masterbatch R&amp;D and raw material supply to skilled R&amp;D Man Power — MD TechKanpur
+              is your trusted polymer colour partner across India.
             </p>
           </div>
 
@@ -336,7 +336,7 @@ const Home = () => {
           <div className="container banner-strip-content">
             <div className="bstrip-text">
               <h2 className="bstrip-title">Quality Colours · Better Performance</h2>
-              <p className="bstrip-sub">R&amp;D &nbsp;|&nbsp; Supply &nbsp;|&nbsp; Contract Mixing (Theka)</p>
+              <p className="bstrip-sub">R&amp;D &nbsp;|&nbsp; Supply &nbsp;|&nbsp; R&amp;D Man Power</p>
             </div>
             <div className="bstrip-actions">
               <a href="tel:7499645819" className="btn btn-primary btn-large">
@@ -464,7 +464,7 @@ const Home = () => {
             <div className="gold-divider" style={{ margin: '0 0 1rem 0' }} />
             <span className="section-subtitle" style={{ textAlign: 'left', display: 'block', marginBottom: '0.75rem' }}>Why MD TechKanpur</span>
             <h2 className="section-title" style={{ textAlign: 'left', marginBottom: '1.5rem' }}>
-              Kanpur's Most Trusted<br />Colour &amp; Compound Experts
+              Most Trusted<br />Colour &amp; Compound Experts
             </h2>
             <p className="section-desc" style={{ textAlign: 'left', marginBottom: '2.5rem' }}>
               With over 20 years of experience in the polymer and masterbatch industry, we bring deep colour-matching
@@ -475,7 +475,7 @@ const Home = () => {
                 { icon: <Palette size={20} />, title: 'Custom Shade R&D', desc: 'Exact colour development tailored to your physical samples, RAL codes, and live market demand.' },
                 { icon: <Zap size={20} />, title: 'Fast Turnaround', desc: 'Quick sample matching, dependable dispatch timelines, and responsive B2B coordination.' },
                 { icon: <FlaskConical size={20} />, title: 'Consistent Dispersion', desc: 'Reliable pigment dispersion and heat stability across household, film, raffia, and engineering grades.' },
-                { icon: <Shield size={20} />, title: 'Trusted Contract Work', desc: 'Experienced team executing Ready Mix Colour contract mixing (theka) directly at customer factories.' },
+                { icon: <Shield size={20} />, title: 'Skilled R&D Man Power', desc: 'Experienced technical team delivering Ready Mix Colour and R&D Man Power support directly at customer factories.' },
               ].map((feat, i) => (
                 <div key={i} className="why-feat-row">
                   <div className="why-feat-icon">{feat.icon}</div>
@@ -647,7 +647,7 @@ const Home = () => {
                     name="quote" 
                     rows="4" 
                     required 
-                    placeholder="Describe your experience with our masterbatches, raw materials, or contract colour mixing..." 
+                    placeholder="Describe your experience with our masterbatches, raw materials, or R&D Man Power..." 
                     value={reviewForm.quote} 
                     onChange={handleReviewChange}
                     style={{ padding: '0.75rem', borderRadius: 'var(--border-radius-sm)', border: '1px solid var(--border-primary)', background: 'var(--bg-primary)', color: 'var(--text-primary)', resize: 'vertical' }}

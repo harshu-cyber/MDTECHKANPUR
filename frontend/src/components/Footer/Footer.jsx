@@ -25,8 +25,8 @@ const Footer = () => {
               <img src="/logo-new.png" alt="MD TechKanpur Logo" className="footer-logo" />
             </Link>
             <p className="brand-summary">
-              MD TechKanpur is Kanpur's trusted partner for Plastic Color Masterbatch R&amp;D,
-              Engineering Compounds, Raw Material Supply &amp; Contract Color Mixing (Theka). <em>Innovate · Produce · Empower.</em>
+              MD TechKanpur is your trusted partner for Plastic Color Masterbatch R&amp;D,
+              Engineering Compounds, Raw Material Supply &amp; R&amp;D Man Power. <em>Innovate · Produce · Empower.</em>
             </p>
             <div className="footer-social-row">
               <a
@@ -77,7 +77,7 @@ const Footer = () => {
               </li>
               <li>
                 <span className="footer-link-icon"><Package size={12} /></span>
-                Contract Color Mixing (Theka)
+                R&amp;D Man Power
               </li>
               <li>
                 <span className="footer-link-icon"><Package size={12} /></span>
@@ -133,12 +133,12 @@ const Footer = () => {
           <div className="bottom-deck-top">
             <p className="copyright-text">
               © {currentYear} <strong>MD TechKanpur</strong>. All rights reserved.
-              &nbsp;·&nbsp; Kanpur's Trusted Masterbatch &amp; Colour Partner
+              &nbsp;·&nbsp; Trusted Masterbatch &amp; Colour Partner
             </p>
             <div className="bottom-tags">
               <span className="compliance-tag">Masterbatch R&amp;D</span>
               <span className="compliance-tag">Quality Assured</span>
-              <span className="compliance-tag">Contract Colour Mixing</span>
+              <span className="compliance-tag">R&amp;D Man Power</span>
             </div>
           </div>
 

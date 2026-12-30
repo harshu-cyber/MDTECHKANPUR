@@ -187,32 +187,32 @@ export const products = [
   },
   {
     id: 'contract-color-mixing',
-    name: 'Contract Color Mixing (Theka) — Ready Mix Colour',
-    subtitle: 'On-site colour blending & compounding support at customer factories',
+    name: 'R&D Man Power — Ready Mix Colour Support',
+    subtitle: 'Skilled on-site R&D manpower & colour development support at customer factories',
     img: '/img-bags.jpg',
-    shortDesc: 'Experienced technical team handling Ready Mix Colour development and contract color mixing (theka) directly at customer factories with consistent output.',
-    desc: 'MD TechKanpur specializes in factory-level contract color mixing ("सभी फैक्ट्रियों में ठेके पर Ready Mix Colour का काम करते हैं"). Our skilled team works on-site to deliver accurate shade matching, steady shift-wise output, and smooth colour transitions across Household, Houseware, Thermoware, Tarpaulin, and Raffia production lines.',
-    badge: 'Contract Work (Theka)',
+    shortDesc: 'Experienced R&D manpower team handling Ready Mix Colour development and technical colour support directly at customer factories with consistent output.',
+    desc: 'MD TechKanpur provides skilled factory-level R&D Man Power for plastic and masterbatch units. Our trained team works on-site to deliver accurate shade matching, steady shift-wise output, and smooth colour transitions across Household, Houseware, Thermoware, Tarpaulin, and Raffia production lines.',
+    badge: 'R&D Man Power',
     category: 'contract',
     colorCode: '#e6b933',
     technicalSpecs: {
       'Carrier Resin': 'PP / LDPE / HDPE / ABS / EVA / Custom',
       'Heat Stability': 'Matched to factory process profile',
       'Light Fastness': 'As per client shade specification',
-      'Work Model': 'On-site contract basis (Theka)',
+      'Work Model': 'On-site R&D Man Power & Technical Support',
       'Sectors Covered': 'Household, Houseware, Thermoware, Tarpaulin, Raffia',
       'Quality Check': 'Live shade comparison & shift batch logging'
     },
     applications: [
-      'On-site Ready Mix Colour operations at plastic factories',
+      'On-site R&D Man Power & Ready Mix Colour support at plastic factories',
       'Custom colour development directly on production batches',
       'Multi-shift shade consistency management for bulk orders',
       'Rapid shade matching as per market demand'
     ],
     keyBenefits: [
-      'Skilled, reliable technical team managed by MD TechKanpur',
+      'Skilled, reliable R&D manpower managed by MD TechKanpur',
       'Consistent colour accuracy with reduced material wastage',
-      'Flexible contract terms suited to small and large factories',
+      'Flexible support model suited to small and large factories',
       'Direct founder oversight for quality and timely execution'
     ]
   },
@@ -318,8 +318,8 @@ export const products = [
     name: 'Servo Hydraulic Injection Moulding Machine',
     subtitle: 'High-precision toggle-clamp plastic moulding system',
     img: '/img-injection-moulder.png',
-    shortDesc: 'Fast-cycle injection moulding machines operated in factory contract work and shade trials with servo motor pumps and microprocessor controls (in-use equipment, not for sale).',
-    desc: 'Used across contract factory operations (theka) and colour verification trials, these Injection Moulding Machines combine rigid mechanical design with energy-saving servo hydraulics for precise pressure control and consistent part finish. Note: Shown as equipment we work with and operate — not offered for sale or repair.',
+    shortDesc: 'Fast-cycle injection moulding machines operated in R&D manpower workflows and shade trials with servo motor pumps and microprocessor controls (in-use equipment, not for sale).',
+    desc: 'Used across R&D Man Power operations and colour verification trials, these Injection Moulding Machines combine rigid mechanical design with energy-saving servo hydraulics for precise pressure control and consistent part finish. Note: Shown as equipment we work with and operate — not offered for sale or repair.',
     badge: 'In-Use · Moulding',
     category: 'moulding',
     isInUse: true,

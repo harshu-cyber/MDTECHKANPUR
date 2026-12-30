@@ -77,7 +77,7 @@ const ContactPage = () => {
     <div className="contact-page-wrapper ani-fade-in">
       <SEO 
         title="Contact Us | MD TechKanpur"
-        description="Get in touch with MD TechKanpur for plastic color masterbatches, filler masterbatches, engineering compounds, raw materials, and contract color mixing (theka) inquiries."
+        description="Get in touch with MD TechKanpur for plastic color masterbatches, filler masterbatches, engineering compounds, raw materials, and R&D Man Power inquiries."
       />
 
       {/* Hero */}
@@ -86,7 +86,7 @@ const ContactPage = () => {
           <span className="section-subtitle">Get In Touch</span>
           <h1 className="contact-hero-title">Contact MD TechKanpur</h1>
           <p className="contact-hero-desc">
-            Looking for custom masterbatch colours, raw material granules, or contract color mixing (theka)? Our team is here to help.
+            Looking for custom masterbatch colours, raw material granules, or R&amp;D Man Power? Our team is here to help.
             Call us directly at <strong style={{color:'#c9a227'}}>7499645819</strong> or fill in the form below.
           </p>
         </div>
@@ -135,7 +135,7 @@ const ContactPage = () => {
             <div className="trust-strip glass-panel">
               <span className="trust-badge">Masterbatch R&amp;D</span>
               <span className="trust-badge">Custom Colours</span>
-              <span className="trust-badge">Theka Work</span>
+              <span className="trust-badge">R&amp;D Man Power</span>
               <span className="trust-badge">Fast Response</span>
             </div>
           </div>
@@ -215,7 +215,7 @@ const ContactPage = () => {
                     <option value="engineering-compounds">Engineering Color Compounds</option>
                     <option value="specialty-masterbatch">Pearl, Fluorescent &amp; Marble MB</option>
                     <option value="rubber-toy-colours">Rubber, Shoe Sole &amp; Toy Colours</option>
-                    <option value="contract-color-mixing">Contract Color Mixing (Theka)</option>
+                    <option value="contract-color-mixing">R&amp;D Man Power</option>
                     <option value="polymer-granules-raw">Raw Material / Granules</option>
                     <option value="other">Other / Custom Colour Requirement</option>
                   </select>
@@ -240,7 +240,7 @@ const ContactPage = () => {
 
               <div className={`form-group ${errors.message ? 'has-error' : ''}`}>
                 <label htmlFor="message">Describe Your Requirement *</label>
-                <textarea id="message" name="message" rows="5" placeholder="e.g. Need custom royal blue PP color masterbatch with 2% dosage. Or: Inquiry for Ready Mix Colour contract work (theka) at our factory..." value={form.message} onChange={handleChange}></textarea>
+                <textarea id="message" name="message" rows="5" placeholder="e.g. Need custom royal blue PP color masterbatch with 2% dosage. Or: Inquiry for skilled R&D Man Power at our factory..." value={form.message} onChange={handleChange}></textarea>
                 {errors.message && <span className="error-msg">{errors.message}</span>}
               </div>
 

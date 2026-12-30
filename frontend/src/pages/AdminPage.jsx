@@ -10,7 +10,7 @@ import './AdminPage.css';
 /* ─── Constants ─── */
 const POSITION_TITLES = {
   'color-matching-specialist': 'Colour Matching & Masterbatch R&D Specialist',
-  'production-supervisor': 'Contract Mixing (Theka) Supervisor',
+  'production-supervisor': 'R&D Man Power Supervisor',
   'qc-lab-analyst': 'Quality Control & Polymer Testing Analyst',
   'client-coordinator': 'B2B Client & Raw Material Coordinator'
 };
@@ -28,7 +28,7 @@ const MOCK_TEAM = [
 const MOCK_INQUIRIES = [
   { id: 'INQ-001', companyName: 'Sharma Plastics Pvt Ltd', contactName: 'Arvind Sharma', email: 'arvind@sharmaplastics.com', phone: '9988776655', productId: 'color-masterbatch', message: 'Need custom royal blue PP color masterbatch at 2% dosage for household buckets. Request sample.', timestamp: '2026-05-28T09:30:00Z', status: 'pending' },
   { id: 'INQ-002', companyName: 'Gupta Poly Industries', contactName: 'Manoj Gupta', email: 'manoj@guptapoly.com', phone: '9876543211', productId: 'filler-masterbatch', message: 'Looking for calcium carbonate filler masterbatch for LDPE film bags. Seeking quote.', timestamp: '2026-05-29T11:15:00Z', status: 'replied' },
-  { id: 'INQ-003', companyName: 'Singh Polymer Works', contactName: 'Deepak Singh', email: 'deepak@singhpolymer.in', phone: '8765432109', productId: 'contract-color-mixing', message: 'Interested in Ready Mix Colour contract work (theka) for our Kanpur unit.', timestamp: '2026-05-30T08:00:00Z', status: 'pending' }
+  { id: 'INQ-003', companyName: 'Singh Polymer Works', contactName: 'Deepak Singh', email: 'deepak@singhpolymer.in', phone: '8765432109', productId: 'contract-color-mixing', message: 'Interested in skilled R&D Man Power support for our factory unit.', timestamp: '2026-05-30T08:00:00Z', status: 'pending' }
 ];
 
 /* ─── Sidebar Items Config ─── */

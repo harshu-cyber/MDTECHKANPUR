@@ -7,7 +7,7 @@ const WhatsAppButton = () => {
   
   // MD TechKanpur real WhatsApp number
   const phoneNumber = "917499645819";
-  const defaultMessage = encodeURIComponent("Hello MD TechKanpur, I want to inquire about plastic color masterbatches, compounds, raw materials, or contract color mixing (theka). Please connect me with your team.");
+  const defaultMessage = encodeURIComponent("Hello MD TechKanpur, I want to inquire about plastic color masterbatches, compounds, raw materials, or R&D Man Power. Please connect me with your team.");
   const waUrl = `https://wa.me/${phoneNumber}?text=${defaultMessage}`;
 
   return (

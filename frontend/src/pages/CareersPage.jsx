@@ -16,7 +16,7 @@ const activeJobs = [
   },
   {
     id: 'production-supervisor',
-    title: 'Contract Mixing (Theka) Supervisor',
+    title: 'R&D Man Power Supervisor',
     department: 'Factory Operations',
     location: 'Kanpur / Client Sites',
     type: 'Full-Time',
@@ -93,7 +93,7 @@ const CareersPage = () => {
     <div className="careers-page-wrapper ani-fade-in">
       <SEO 
         title="Careers & Jobs | MD TechKanpur"
-        description="Join MD TechKanpur's team in masterbatch R&D, colour matching, quality control, and contract color mixing operations. Apply now."
+        description="Join MD TechKanpur's team in masterbatch R&D, colour matching, quality control, and R&D Man Power operations. Apply now."
       />
       {/* Hero Header */}
       <section className="careers-hero">
@@ -101,7 +101,7 @@ const CareersPage = () => {
           <span className="section-subtitle">Work With Us</span>
           <h1 className="careers-hero-title">Build Your Career in Polymer R&amp;D</h1>
           <p className="careers-hero-desc">
-            Join Kanpur's dedicated team in masterbatch colour development, quality testing, and contract color mixing operations. We offer hands-on learning and steady growth.
+            Join our dedicated team in masterbatch colour development, quality testing, and R&amp;D Man Power operations. We offer hands-on learning and steady growth.
           </p>
         </div>
       </section>
