@@ -9,26 +9,26 @@ import './AdminPage.css';
 
 /* ─── Constants ─── */
 const POSITION_TITLES = {
-  'service-engineer': 'Commissioning & AMC Engineer',
-  'plc-specialist': 'PLC & Automation Programmer',
-  'sales-rep': 'Machinery Sales Executive',
-  'cnc-machinist': 'CNC Lathe & Milling Machinist'
+  'color-matching-specialist': 'Colour Matching & Masterbatch R&D Specialist',
+  'production-supervisor': 'Contract Mixing (Theka) Supervisor',
+  'qc-lab-analyst': 'Quality Control & Polymer Testing Analyst',
+  'client-coordinator': 'B2B Client & Raw Material Coordinator'
 };
 
 const MOCK_APPLICATIONS = [
-  { id: 'app_mock1', name: 'Rajesh Malhotra', email: 'rajesh.m@gmail.com', mobile: '9812345670', position: 'service-engineer', experience: '5', cvLink: 'https://drive.google.com/file/d/mock-resume-rajesh/view', message: 'Experienced in twin-screw compounding lines commissioning. Installed 30+ extruders.', status: 'Pending', date: '28 May 2026, 10:15 am' },
-  { id: 'app_mock2', name: 'Siddharth Mishra', email: 'sid.mishra@automation.com', mobile: '8877665544', position: 'plc-specialist', experience: '4', cvLink: 'https://drive.google.com/file/d/mock-resume-sid/view', message: 'PLC Panel developer specializing in Siemens S7-1200 and Techmation controls.', status: 'Shortlisted', date: '29 May 2026, 04:30 pm' },
-  { id: 'app_mock3', name: 'Vikas Yadav', email: 'vikas.yadav@machinery.in', mobile: '7766554433', position: 'sales-rep', experience: '6', cvLink: 'https://drive.google.com/file/d/mock-resume-vikas/view', message: 'B2B sales background in northern India selling blown film extruders.', status: 'Hired', date: '25 May 2026, 02:00 pm', addedToTeam: true }
+  { id: 'app_mock1', name: 'Rajesh Malhotra', email: 'rajesh.m@gmail.com', mobile: '9812345670', position: 'color-matching-specialist', experience: '5', cvLink: 'https://drive.google.com/file/d/mock-resume-rajesh/view', message: 'Experienced in PP/PE colour masterbatch development and RAL shade matching.', status: 'Pending', date: '28 May 2026, 10:15 am' },
+  { id: 'app_mock2', name: 'Siddharth Mishra', email: 'sid.mishra@polymers.com', mobile: '8877665544', position: 'qc-lab-analyst', experience: '4', cvLink: 'https://drive.google.com/file/d/mock-resume-sid/view', message: 'QC analyst specializing in pigment dispersion, MFI testing, and heat stability checks.', status: 'Shortlisted', date: '29 May 2026, 04:30 pm' },
+  { id: 'app_mock3', name: 'Vikas Yadav', email: 'vikas.yadav@example.in', mobile: '7766554433', position: 'client-coordinator', experience: '6', cvLink: 'https://drive.google.com/file/d/mock-resume-vikas/view', message: 'B2B coordination background in northern India handling raw material and masterbatch clients.', status: 'Hired', date: '25 May 2026, 02:00 pm', addedToTeam: true }
 ];
 
 const MOCK_TEAM = [
-  { id: 'team_mock3', name: 'Vikas Yadav', email: 'vikas.yadav@machinery.in', mobile: '7766554433', position: 'sales-rep', hiredDate: '25 May 2026' }
+  { id: 'team_mock3', name: 'Vikas Yadav', email: 'vikas.yadav@example.in', mobile: '7766554433', position: 'client-coordinator', hiredDate: '25 May 2026' }
 ];
 
 const MOCK_INQUIRIES = [
-  { id: 'INQ-001', companyName: 'Sharma Plastics Pvt Ltd', contactName: 'Arvind Sharma', email: 'arvind@sharmaplastics.com', phone: '9988776655', productId: 'single-screw-extruder', message: 'Need a 65mm single screw extruder for PP pipe production. Seeking price quotation and delivery timeline.', timestamp: '2026-05-28T09:30:00Z', status: 'pending' },
-  { id: 'INQ-002', companyName: 'Gupta Poly Industries', contactName: 'Manoj Gupta', email: 'manoj@guptapoly.com', phone: '9876543211', productId: 'injection-moulding-machine', message: 'Looking for 150 ton injection moulding machine for container manufacturing. Request demo.', timestamp: '2026-05-29T11:15:00Z', status: 'replied' },
-  { id: 'INQ-003', companyName: 'Singh Engineering Works', contactName: 'Deepak Singh', email: 'deepak@singheng.in', phone: '8765432109', productId: 'screw-barrel-spares', message: 'Need urgent replacement screw barrel for our 45mm extruder. Machine is down.', timestamp: '2026-05-30T08:00:00Z', status: 'pending' }
+  { id: 'INQ-001', companyName: 'Sharma Plastics Pvt Ltd', contactName: 'Arvind Sharma', email: 'arvind@sharmaplastics.com', phone: '9988776655', productId: 'color-masterbatch', message: 'Need custom royal blue PP color masterbatch at 2% dosage for household buckets. Request sample.', timestamp: '2026-05-28T09:30:00Z', status: 'pending' },
+  { id: 'INQ-002', companyName: 'Gupta Poly Industries', contactName: 'Manoj Gupta', email: 'manoj@guptapoly.com', phone: '9876543211', productId: 'filler-masterbatch', message: 'Looking for calcium carbonate filler masterbatch for LDPE film bags. Seeking quote.', timestamp: '2026-05-29T11:15:00Z', status: 'replied' },
+  { id: 'INQ-003', companyName: 'Singh Polymer Works', contactName: 'Deepak Singh', email: 'deepak@singhpolymer.in', phone: '8765432109', productId: 'contract-color-mixing', message: 'Interested in Ready Mix Colour contract work (theka) for our Kanpur unit.', timestamp: '2026-05-30T08:00:00Z', status: 'pending' }
 ];
 
 /* ─── Sidebar Items Config ─── */
@@ -894,7 +894,7 @@ const AdminPage = () => {
                         <label>Task Title <span className="req">*</span></label>
                         <input
                           type="text"
-                          placeholder="e.g. Weekly machine inspection report"
+                          placeholder="e.g. Weekly colour matching batch report"
                           value={assignForm.title}
                           onChange={e => setAssignForm(p => ({ ...p, title: e.target.value }))}
                           required

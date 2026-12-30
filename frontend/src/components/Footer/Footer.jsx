@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Mail, Phone, MapPin, Send, Settings, Wrench, Package } from 'lucide-react';
+import { Mail, Phone, MapPin, Send, Layers, Package, FlaskConical } from 'lucide-react';
 import './Footer.css';
 
 const Footer = () => {
@@ -25,12 +25,12 @@ const Footer = () => {
               <img src="/logo-new.png" alt="MD TechKanpur Logo" className="footer-logo" />
             </Link>
             <p className="brand-summary">
-              MD TechKanpur is Kanpur's trusted partner for Plastic Machinery Sales,
-              Spare Parts & Raw Material Supply. <em>Innovate · Produce · Empower.</em>
+              MD TechKanpur is Kanpur's trusted partner for Plastic Color Masterbatch R&amp;D,
+              Engineering Compounds, Raw Material Supply &amp; Contract Color Mixing (Theka). <em>Innovate · Produce · Empower.</em>
             </p>
             <div className="footer-social-row">
               <a
-                href="https://wa.me/917499645819?text=Hello%20MD%20TechKanpur%2C%20I%20want%20to%20inquire%20about%20plastic%20machinery."
+                href="https://wa.me/917499645819?text=Hello%20MD%20TechKanpur%2C%20I%20want%20to%20inquire%20about%20masterbatch%20colours%20and%20polymer%20compounds."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="footer-social-btn wa-btn"
@@ -52,7 +52,7 @@ const Footer = () => {
               <li><Link to="/">Home</Link></li>
               <li><Link to="/about">About Us</Link></li>
               <li><Link to="/founder">Our Team</Link></li>
-              <li><Link to="/products">Products & Machinery</Link></li>
+              <li><Link to="/products">Products &amp; Solutions</Link></li>
               <li><Link to="/infrastructure">Infrastructure</Link></li>
               <li><Link to="/careers">Careers</Link></li>
               <li><Link to="/contact">Contact & Inquiries</Link></li>
@@ -61,23 +61,23 @@ const Footer = () => {
 
           {/* Col 3: Products */}
           <div className="footer-col">
-            <span className="footer-col-title">Our Products</span>
+            <span className="footer-col-title">Our Solutions</span>
             <ul className="footer-links">
               <li>
-                <span className="footer-link-icon"><Settings size={12} /></span>
-                Plastic Extruders
+                <span className="footer-link-icon"><Layers size={12} /></span>
+                Color &amp; Filler Masterbatches
               </li>
               <li>
-                <span className="footer-link-icon"><Settings size={12} /></span>
-                Injection Moulding Machines
+                <span className="footer-link-icon"><FlaskConical size={12} /></span>
+                Engineering Color Compounds
+              </li>
+              <li>
+                <span className="footer-link-icon"><Layers size={12} /></span>
+                Pearl, Fluorescent &amp; Marble MB
               </li>
               <li>
                 <span className="footer-link-icon"><Package size={12} /></span>
-                Auxiliary Equipment
-              </li>
-              <li>
-                <span className="footer-link-icon"><Package size={12} /></span>
-                Spare Parts Supply
+                Contract Color Mixing (Theka)
               </li>
               <li>
                 <span className="footer-link-icon"><Package size={12} /></span>
@@ -133,12 +133,12 @@ const Footer = () => {
           <div className="bottom-deck-top">
             <p className="copyright-text">
               © {currentYear} <strong>MD TechKanpur</strong>. All rights reserved.
-              &nbsp;·&nbsp; Kanpur's Trusted Plastic Machinery Partner
+              &nbsp;·&nbsp; Kanpur's Trusted Masterbatch &amp; Colour Partner
             </p>
             <div className="bottom-tags">
-              <span className="compliance-tag">Machinery Sales</span>
+              <span className="compliance-tag">Masterbatch R&amp;D</span>
               <span className="compliance-tag">Quality Assured</span>
-              <span className="compliance-tag">Genuine Spare Parts</span>
+              <span className="compliance-tag">Contract Colour Mixing</span>
             </div>
           </div>
 

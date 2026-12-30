@@ -36,7 +36,7 @@ const Navbar = () => {
         <div className="container top-bar-container">
           <div className="top-bar-item">
             <Globe size={13} />
-            <span>526 K, Barra Vishwa Bank, Kanpur — Plastic Machinery Dealers</span>
+            <span>526 K, Barra Vishwa Bank, Kanpur — Masterbatch R&amp;D &amp; Colour Specialists</span>
           </div>
           <div className="top-bar-item flex-right">
             <Award size={13} color="var(--accent-primary)" />
@@ -75,46 +75,53 @@ const Navbar = () => {
                 to="/products" 
                 className={({ isActive }) => `nav-link nav-link-dropdown ${isActive ? 'active' : ''}`}
               >
-                Machinery &amp; Products <ChevronDown size={14} className="dropdown-arrow" />
+                Products &amp; Solutions <ChevronDown size={14} className="dropdown-arrow" />
               </NavLink>
 
               {showMegaMenu && (
                 <div className="mega-dropdown ani-scale-in">
                   <div className="mega-grid">
                     <div className="mega-col intro-col">
-                      <span className="mega-col-title">MD Tech Machinery</span>
-                      <p className="mega-col-desc">Explore our high-performance extruders, injection moulding systems, robust auxiliary equipment, and genuine spare parts.</p>
+                      <span className="mega-col-title">MD Tech Masterbatches</span>
+                      <p className="mega-col-desc">Explore our custom plastic color masterbatches, filler masterbatches, engineering compounds, raw materials, and contract color mixing (theka).</p>
                       <Link to="/products" className="btn btn-primary mega-cta-btn" onClick={() => setShowMegaMenu(false)}>View Full Catalog</Link>
                     </div>
                     <div className="mega-col links-col">
-                      <span className="mega-col-title">Machinery Categories</span>
+                      <span className="mega-col-title">Product Categories</span>
                       <div className="mega-links-grid">
-                        <Link to="/products?category=extruder" className="mega-link-item" onClick={() => setShowMegaMenu(false)}>
+                        <Link to="/products?category=color_mb" className="mega-link-item" onClick={() => setShowMegaMenu(false)}>
                           <span className="badge-dot color-additive"></span>
                           <div>
-                            <span className="mega-link-name">Plastic Extruders</span>
-                            <span className="mega-link-sub">Single &amp; twin screw extruders</span>
+                            <span className="mega-link-name">Color Masterbatches</span>
+                            <span className="mega-link-sub">Custom shades &amp; RAL matching</span>
                           </div>
                         </Link>
-                        <Link to="/products?category=moulding" className="mega-link-item" onClick={() => setShowMegaMenu(false)}>
+                        <Link to="/products?category=filler_mb" className="mega-link-item" onClick={() => setShowMegaMenu(false)}>
                           <span className="badge-dot color-color"></span>
                           <div>
-                            <span className="mega-link-name">Injection Moulding</span>
-                            <span className="mega-link-sub">Servo-driven precision machines</span>
+                            <span className="mega-link-name">Filler Masterbatches</span>
+                            <span className="mega-link-sub">Cost-effective CaCO₃ grades</span>
                           </div>
                         </Link>
-                        <Link to="/products?category=auxiliary" className="mega-link-item" onClick={() => setShowMegaMenu(false)}>
+                        <Link to="/products?category=engineering" className="mega-link-item" onClick={() => setShowMegaMenu(false)}>
                           <span className="badge-dot color-filler"></span>
                           <div>
-                            <span className="mega-link-name">Auxiliary Equipment</span>
-                            <span className="mega-link-sub">Dryers, chillers &amp; autoloaders</span>
+                            <span className="mega-link-name">Engineering Compounds</span>
+                            <span className="mega-link-sub">High-heat &amp; UV-stable grades</span>
                           </div>
                         </Link>
-                        <Link to="/products?category=spares" className="mega-link-item" onClick={() => setShowMegaMenu(false)}>
+                        <Link to="/products?category=specialty" className="mega-link-item" onClick={() => setShowMegaMenu(false)}>
                           <span className="badge-dot color-white"></span>
                           <div>
-                            <span className="mega-link-name">Genuine Spare Parts</span>
-                            <span className="mega-link-sub">Screws, barrels &amp; custom parts</span>
+                            <span className="mega-link-name">Specialty &amp; Rubber Colours</span>
+                            <span className="mega-link-sub">Pearl, fluorescent, marble &amp; toys</span>
+                          </div>
+                        </Link>
+                        <Link to="/products?category=contract" className="mega-link-item" onClick={() => setShowMegaMenu(false)}>
+                          <span className="badge-dot color-black"></span>
+                          <div>
+                            <span className="mega-link-name">Contract Mixing (Theka)</span>
+                            <span className="mega-link-sub">On-site ready mix colour work</span>
                           </div>
                         </Link>
                         <Link to="/products?category=raw_material" className="mega-link-item" onClick={() => setShowMegaMenu(false)}>
@@ -177,7 +184,7 @@ const Navbar = () => {
             Our Team
           </NavLink>
           <NavLink to="/products" className={({ isActive }) => `mobile-nav-link ${isActive ? 'active' : ''}`} onClick={() => setIsOpen(false)}>
-            Machinery &amp; Products
+            Products &amp; Solutions
           </NavLink>
           <NavLink to="/infrastructure" className={({ isActive }) => `mobile-nav-link ${isActive ? 'active' : ''}`} onClick={() => setIsOpen(false)}>
             Infrastructure

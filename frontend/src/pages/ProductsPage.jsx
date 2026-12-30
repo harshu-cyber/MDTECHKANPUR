@@ -22,17 +22,22 @@ const ProductsPage = () => {
     if (catParam) setActiveCategory(catParam);
   }, [searchParams]);
 
+  const MACHINERY_CATEGORIES = ['extruder', 'moulding', 'auxiliary', 'spares'];
+
   const categories = [
-    { id: 'all', label: 'All Products' },
-    { id: 'extruder', label: 'Extruders' },
-    { id: 'moulding', label: 'Injection Moulding' },
-    { id: 'auxiliary', label: 'Auxiliaries' },
-    { id: 'spares', label: 'Spare Parts' },
+    { id: 'all', label: 'All' },
+    { id: 'color_mb', label: 'Color MB' },
+    { id: 'filler_mb', label: 'Filler MB' },
+    { id: 'engineering', label: 'Engineering' },
+    { id: 'specialty', label: 'Specialty & Rubber' },
+    { id: 'contract', label: 'Contract (Theka)' },
     { id: 'raw_material', label: 'Raw Materials' },
+    { id: 'machinery', label: 'Machines We Use' },
   ];
 
   const filteredProducts = products.filter(p => {
-    const matchCat = activeCategory === 'all' || p.category === activeCategory;
+    const matchCat = activeCategory === 'all'
+      || (activeCategory === 'machinery' ? MACHINERY_CATEGORIES.includes(p.category) : p.category === activeCategory);
     const matchSearch = searchQuery.trim() === '' || 
       p.name.toLowerCase().includes(searchQuery.toLowerCase()) ||
       p.shortDesc.toLowerCase().includes(searchQuery.toLowerCase());
@@ -42,18 +47,18 @@ const ProductsPage = () => {
   return (
     <div className="products-page-wrapper ani-fade-in">
       <SEO 
-        title="Our Products & Machinery | MD TechKanpur"
-        description="Browse our range of plastic extruders, injection moulding machines, auxiliary equipment, and plastic raw materials in Kanpur."
+        title="Our Products & Equipment | MD TechKanpur"
+        description="Browse our masterbatches, engineering compounds, rubber colours, raw materials, contract color mixing (theka), and the plastic processing machines we operate in Kanpur."
       />
 
       {/* Page Header */}
       <section className="products-hero">
         <div className="container">
-          <span className="section-subtitle">Product Catalog</span>
-          <h1 className="products-hero-title">Plastic Machinery &amp; Products</h1>
+          <span className="section-subtitle">Product &amp; Equipment Catalog</span>
+          <h1 className="products-hero-title">Masterbatch Solutions &amp; Equipment We Use</h1>
           <p className="products-hero-desc">
-            Browse our range of plastic extruders, injection moulding machines, auxiliary equipment, spare parts,
-            and raw material — all available for sale and AMC.
+            Explore our plastic color masterbatches, filler masterbatches, engineering compounds, raw materials,
+            and contract color mixing (theka) — alongside the processing machines we operate (for use only, not for sale).
           </p>
 
           {/* Search Bar */}
@@ -61,7 +66,7 @@ const ProductsPage = () => {
             <Search size={18} className="search-icon" />
             <input
               type="text"
-              placeholder="Search machinery, extruders, parts, or polymer raw materials..."
+              placeholder="Search masterbatches, filler, compounds, granules, or in-use machines..."
               className="search-input"
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
@@ -95,7 +100,7 @@ const ProductsPage = () => {
 
           {/* Result Count */}
           <p className="result-count">
-            Showing <strong>{filteredProducts.length}</strong> of <strong>{products.length}</strong> machinery products &amp; spares
+            Showing <strong>{filteredProducts.length}</strong> of <strong>{products.length}</strong> solutions &amp; in-use equipment
           </p>
 
           {/* Products Full Grid */}
@@ -104,8 +109,14 @@ const ProductsPage = () => {
               <div key={product.id} className="product-full-card glass-panel">
                 <div className="product-color-bar" style={{ background: product.colorCode }}></div>
                 {product.img && (
-                  <div className="product-card-image-wrapper">
-                    <img src={product.img} alt={product.name} className="product-card-image" loading="lazy" />
+                  <div className="product-card-image-wrapper" style={product.id === 'ready-mix-colour-packet' ? { background: '#0b1120' } : undefined}>
+                    <img
+                      src={product.img}
+                      alt={product.name}
+                      className="product-card-image"
+                      style={product.id === 'ready-mix-colour-packet' ? { objectFit: 'contain' } : undefined}
+                      loading="lazy"
+                    />
                   </div>
                 )}
                 <div className="product-full-body">
@@ -150,12 +161,20 @@ const ProductsPage = () => {
                   </div>
 
                   <div className="product-full-actions">
-                    <Link to={`/contact?product=${product.id}`} className="btn btn-accent inquiry-btn">
-                      Request Quote
-                    </Link>
-                    <Link to="/contact" className="btn btn-secondary tds-btn">
-                      Download TDS
-                    </Link>
+                    {product.isInUse ? (
+                      <Link to="/contact" className="btn btn-secondary inquiry-btn">
+                        Inquire About Processing
+                      </Link>
+                    ) : (
+                      <>
+                        <Link to={`/contact?product=${product.id}`} className="btn btn-accent inquiry-btn">
+                          Request Quote
+                        </Link>
+                        <Link to="/contact" className="btn btn-secondary tds-btn">
+                          Download TDS
+                        </Link>
+                      </>
+                    )}
                   </div>
                 </div>
               </div>
@@ -234,11 +253,11 @@ const ProductsPage = () => {
               {/* CTA Inside Modal */}
               <div className="modal-cta-bar">
                 <Link
-                  to={`/contact?product=${selectedProduct.id}`}
+                  to={selectedProduct.isInUse ? '/contact' : `/contact?product=${selectedProduct.id}`}
                   className="btn btn-primary modal-cta-btn"
                   onClick={() => setSelectedProduct(null)}
                 >
-                  Request Sample / Commercial Quote
+                  {selectedProduct.isInUse ? 'Inquire About Processing Work' : 'Request Sample / Commercial Quote'}
                 </Link>
               </div>
             </div>

@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight, Phone, MapPin, Wrench, ShoppingCart, Shield, Zap, Star, ChevronRight, Settings, Cpu, Factory, Layers, Package, CheckCircle2, X } from 'lucide-react';
+import { ArrowRight, Phone, MapPin, FlaskConical, Shield, Zap, Star, ChevronRight, Layers, Factory, Package, Palette, CheckCircle2, X, Sparkles, Maximize2 } from 'lucide-react';
 import { getReviews, submitReview } from '../services/api';
 import SEO from '../components/SEO/SEO';
 import './Home.css';
@@ -35,37 +35,37 @@ function useInView(threshold = 0.15) {
   return [ref, inView];
 }
 
-/* ─── Product categories ─── */
+/* ─── Core Offerings ─── */
 const services = [
   {
     id: 1,
-    icon: <Settings size={32} />,
-    title: 'Plastic Extruders',
-    desc: 'High-performance single & twin-screw extruders for granules, pipes, profiles, sheets and more.',
-    tag: 'SALES',
+    icon: <Palette size={32} />,
+    title: 'Color Masterbatch R&D',
+    desc: 'Custom shade development for Household, Houseware, Thermoware, Pearl, Fluorescent & Marble colour masterbatches.',
+    tag: 'R&D',
     color: '#c9a227',
   },
   {
     id: 2,
-    icon: <Cpu size={32} />,
-    title: 'Injection Moulding Machines',
-    desc: 'Full range of hydraulic & all-electric injection moulding machines — new and refurbished units.',
-    tag: 'SALES',
+    icon: <Layers size={32} />,
+    title: 'Filler & Engineering Compounds',
+    desc: 'High-purity CaCO₃ filler masterbatches, high-heat engineering colour compounds, and rubber/shoe-sole colours.',
+    tag: 'FORMULATION',
     color: '#e6b933',
   },
   {
     id: 3,
-    icon: <Wrench size={32} />,
-    title: 'Auxiliary Equipment',
-    desc: 'Loaders, dryers, chillers, conveyors & material handling systems to complete your production line.',
-    tag: 'INSTALLATION',
+    icon: <Factory size={32} />,
+    title: 'Contract Color Mixing (Theka)',
+    desc: 'Skilled on-site team delivering Ready Mix Colour and contract colour blending directly at customer factories.',
+    tag: 'CONTRACT',
     color: '#a07c10',
   },
   {
     id: 4,
     icon: <Package size={32} />,
     title: 'Raw Material Supply',
-    desc: 'Premium PP, PE, PET, ABS granules and masterbatch raw material for your extrusion and moulding needs.',
+    desc: 'Premium PP, PE, LDPE, HDPE, PET & ABS polymer granules for smooth, consistent plastic production.',
     tag: 'SUPPLY',
     color: '#c9a227',
   },
@@ -75,20 +75,20 @@ const products = [
   {
     id: 1,
     img: '/img-pellets.jpg',
-    title: 'Plastic Granules & Raw Material',
-    desc: 'High-quality PP, PE, PET, ABS granules and raw polymer material for your extrusion and moulding needs.',
+    title: 'Plastic Granules & Masterbatches',
+    desc: 'High-quality PP, PE, PET, ABS granules, color masterbatches, filler MB, and custom engineering compounds.',
   },
   {
     id: 2,
     img: '/img-bags.jpg',
-    title: 'Plastic Film & Bags',
-    desc: 'HD/LD carry bags, courier bags, garbage bags, shopping bags — all film grades and colours available.',
+    title: 'Plastic Film & Bags Applications',
+    desc: 'Colour and filler masterbatches tailored for HD/LD carry bags, courier bags, garbage bags, and tarpaulin films.',
   },
   {
     id: 3,
     img: '/img-gears.jpg',
-    title: 'Moulded Plastic Components',
-    desc: 'Custom plastic gears, housings, fittings and engineering components — we source and supply.',
+    title: 'Engineering & Moulded Applications',
+    desc: 'High-heat, UV-stable colour compounds for technical plastic parts, houseware, thermoware, rubber, and toys.',
   },
 ];
 
@@ -98,21 +98,21 @@ const testimonials = [
     name: 'Ramesh Agarwal',
     company: 'Agarwal Plastics, Kanpur',
     rating: 5,
-    quote: 'MD TechKanpur supplied us a top-quality injection moulding machine at the best price in Kanpur. Excellent team and genuine parts. Highly recommended!',
+    quote: 'MD TechKanpur delivered exact shade matching for our household bucket range. Great dispersion, consistent colour batch after batch, and reliable timelines!',
   },
   {
     id: 2,
     name: 'Sunil Verma',
     company: 'Verma Poly Industries',
     rating: 5,
-    quote: 'We purchased a plastic extruder through them. The installation was smooth, and they trained our staff. Great after-sales support.',
+    quote: 'Their filler masterbatch and raw material supply reduced our cost without hurting film clarity or finish. Very honest and cooperative team.',
   },
   {
     id: 3,
     name: 'Priya Textiles',
     company: 'Priya Poly Films, UP',
     rating: 5,
-    quote: 'Best place to buy plastic machinery in Kanpur. MD TechKanpur gave us the best deal with AMC — machines running perfectly for 2 years.',
+    quote: 'We rely on MD TechKanpur for Ready Mix Colour contract work (theka) at our factory. Consistent quality and smooth coordination across every shift.',
   },
 ];
 
@@ -175,14 +175,14 @@ const Home = () => {
 
   const yearsCount   = useCounter(20, 1500, statsInView);
   const clientsCount = useCounter(500, 1800, statsInView);
-  const machinesCount = useCounter(1200, 2000, statsInView);
+  const shadesCount = useCounter(1200, 2000, statsInView);
   const citiesCount  = useCounter(30, 1400, statsInView);
 
   return (
     <div className="home-page-wrapper">
       <SEO 
         title="MD TechKanpur | Premium Polymer Masterbatch R&D"
-        description="Your trusted partner for Plastic Color Masterbatch, Plastic Compounds, Engineering Compounds, and Additives in Kanpur. Extruders, Injection Moulding, and Auxiliary Equipment."
+        description="Your trusted partner for Plastic Color Masterbatch, Filler Masterbatch, Engineering Compounds, Rubber Colours, Raw Materials, and Contract Color Mixing (Theka) in Kanpur."
       />
 
       {/* ═══════════════════════════════════════
@@ -198,7 +198,7 @@ const Home = () => {
             {/* Badge */}
             <div className="hero-badge">
               <span className="badge-dot-pulse" />
-              <span>Kanpur's #1 Plastic Machinery Contractor</span>
+              <span>Kanpur's Trusted Masterbatch &amp; Colour Specialist</span>
             </div>
 
             <h1 className="hero-main-title">
@@ -207,8 +207,8 @@ const Home = () => {
             </h1>
 
             <p className="hero-description">
-              Your trusted partner for <strong>Plastic Color Masterbatch, Plastic Compounds, Engineering Compounds, Engineering Color Masterbatch, Multilayer, and all Plastic Additives</strong> in Kanpur.
-              Extruders · Injection Moulding · Auxiliary Equipment — all under one roof.
+              Your trusted partner for <strong>Plastic Color Masterbatch, Filler Masterbatch, Engineering Compounds, Rubber Colours, Multilayer, and Plastic Additives</strong> in Kanpur.
+              Custom Shade R&amp;D · Raw Materials · Contract Color Mixing (Theka).
             </p>
 
             <div className="hero-actions">
@@ -236,10 +236,10 @@ const Home = () => {
               <img src="/logo-new.png" alt="MD TechKanpur" className="info-card-logo" />
             </div>
             <div className="info-card-body">
-              <h3 className="info-card-title">Working as Technician &amp; Sales</h3>
-              <p className="info-card-sub">for Plastic Machinery's</p>
+              <h3 className="info-card-title">Masterbatch R&amp;D &amp; Colour Solutions</h3>
+              <p className="info-card-sub">for Plastic &amp; Rubber Industries</p>
               <div className="info-services-list">
-                {['Plastic Extruders', 'Injection Moulding', 'Auxiliary Equipment', 'Raw Material Supply'].map((s, i) => (
+                {['Color & Filler Masterbatch', 'Engineering Compounds', 'Contract Mixing (Theka)', 'Raw Material Supply'].map((s, i) => (
                   <div key={i} className="info-service-row">
                     <ChevronRight size={14} className="info-chevron" />
                     <span>{s}</span>
@@ -281,8 +281,8 @@ const Home = () => {
             <span className="stat-lbl">Happy Clients</span>
           </div>
           <div className="stat-item">
-            <span className="stat-num">{machinesCount}+</span>
-            <span className="stat-lbl">Machines Sold</span>
+            <span className="stat-num">{shadesCount}+</span>
+            <span className="stat-lbl">Custom Shades Developed</span>
           </div>
           <div className="stat-item">
             <span className="stat-num">{citiesCount}+</span>
@@ -301,8 +301,8 @@ const Home = () => {
             <span className="section-subtitle">What We Do</span>
             <h2 className="section-title">Our Core Offerings</h2>
             <p className="section-desc">
-              From plastic machinery sales to raw material supply — MD TechKanpur is your trusted
-              plastic machinery partner in Kanpur &amp; beyond.
+              From custom masterbatch R&amp;D and raw material supply to contract color mixing (theka) — MD TechKanpur
+              is your trusted polymer colour partner in Kanpur &amp; beyond.
             </p>
           </div>
 
@@ -335,8 +335,8 @@ const Home = () => {
         <div className="banner-strip-overlay">
           <div className="container banner-strip-content">
             <div className="bstrip-text">
-              <h2 className="bstrip-title">Quality Machines · Better Performance</h2>
-              <p className="bstrip-sub">Sales &nbsp;|&nbsp; Supply &nbsp;|&nbsp; Support</p>
+              <h2 className="bstrip-title">Quality Colours · Better Performance</h2>
+              <p className="bstrip-sub">R&amp;D &nbsp;|&nbsp; Supply &nbsp;|&nbsp; Contract Mixing (Theka)</p>
             </div>
             <div className="bstrip-actions">
               <a href="tel:7499645819" className="btn btn-primary btn-large">
@@ -352,6 +352,75 @@ const Home = () => {
       </section>
 
       {/* ═══════════════════════════════════════
+          FEATURED AD: READY MIX COLOUR PACKETS
+          ═══════════════════════════════════════ */}
+      <section className="promo-spotlight-section">
+        <div className="container">
+          <div className="promo-spotlight-card">
+            <button
+              type="button"
+              className="promo-spotlight-poster"
+              onClick={() => window.dispatchEvent(new CustomEvent('mdtech:open-promo'))}
+              aria-label="Open full Ready Mix Colour Packets poster"
+            >
+              <img
+                src="/ready-mix-colour-poster.jpg"
+                alt="MD TechKanpur Ready Mix Colour Packets — 1 kg and For 25 kg Polymer"
+                loading="lazy"
+              />
+            </button>
+
+            <div className="promo-spotlight-body">
+              <span className="promo-badge">
+                <Sparkles size={13} /> Featured Product · Ready Mix Colour
+              </span>
+              <h2 className="promo-spotlight-title">
+                Ready Mix Colour Packets — 1 kg &amp; For 25 kg Polymer
+              </h2>
+              <p className="promo-spotlight-desc">
+                A premium quality, better colouring solution for recycling granules, household, houseware,
+                thermoware, PP, HD, LD, HIPS, ABS, rubber sheets, sole, toys &amp; more. Pre-measured pouches
+                for quick, uniform colour mixing with zero hassle.
+              </p>
+
+              <div className="promo-shades-grid">
+                {[
+                  { name: 'Green', color: '#16a34a' },
+                  { name: 'Blue', color: '#1d4ed8' },
+                  { name: 'Yellow', color: '#eab308' },
+                  { name: 'Red', color: '#dc2626' },
+                  { name: 'Parrot Green', color: '#65a30d' },
+                  { name: 'Pink', color: '#ec4899' },
+                  { name: 'Brown', color: '#92400e' },
+                ].map((shade) => (
+                  <span key={shade.name} className="promo-shade-pill">
+                    <span className="promo-shade-dot" style={{ backgroundColor: shade.color }} />
+                    {shade.name}
+                  </span>
+                ))}
+              </div>
+
+              <div className="promo-spotlight-actions">
+                <button
+                  type="button"
+                  className="btn btn-primary"
+                  onClick={() => window.dispatchEvent(new CustomEvent('mdtech:open-promo'))}
+                >
+                  <Maximize2 size={16} /> View Full Poster
+                </button>
+                <a href="tel:9278334399" className="btn btn-outline-gold">
+                  <Phone size={16} /> Call: 9278334399
+                </a>
+                <Link to="/products?selected=ready-mix-colour-packet" className="btn btn-secondary">
+                  Product Details <ArrowRight size={15} />
+                </Link>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ═══════════════════════════════════════
           PRODUCTS SHOWCASE
           ═══════════════════════════════════════ */}
       <section className="section products-showcase-section">
@@ -361,8 +430,8 @@ const Home = () => {
             <span className="section-subtitle">Product Range</span>
             <h2 className="section-title">What We Supply</h2>
             <p className="section-desc">
-              We deal in new and refurbished plastic machinery, raw materials, and finished plastic products
-              — ensuring quality at every step.
+              We develop and supply plastic color masterbatches, filler masterbatches, engineering compounds,
+              and raw materials — ensuring consistent quality at every step.
             </p>
           </div>
 
@@ -395,18 +464,18 @@ const Home = () => {
             <div className="gold-divider" style={{ margin: '0 0 1rem 0' }} />
             <span className="section-subtitle" style={{ textAlign: 'left', display: 'block', marginBottom: '0.75rem' }}>Why MD TechKanpur</span>
             <h2 className="section-title" style={{ textAlign: 'left', marginBottom: '1.5rem' }}>
-              Kanpur's Most Trusted<br />Machinery Experts
+              Kanpur's Most Trusted<br />Colour &amp; Compound Experts
             </h2>
             <p className="section-desc" style={{ textAlign: 'left', marginBottom: '2.5rem' }}>
-              With over 20 years in the plastic machinery industry, we bring unmatched technical expertise,
-              genuine spare parts, and trusted B2B partnerships across Northern India.
+              With over 20 years of experience in the polymer and masterbatch industry, we bring deep colour-matching
+              expertise, reliable raw material supply, and trusted B2B partnerships across Northern India.
             </p>
             <div className="why-features">
               {[
-                { icon: <Zap size={20} />, title: 'Wide Product Range', desc: 'Plastic extruders, injection moulding machines, auxiliaries & raw materials — all under one roof.' },
-                { icon: <ShoppingCart size={20} />, title: 'Best Price Guarantee', desc: 'Transparent pricing with no hidden costs. Best market rates on all machinery.' },
-                { icon: <Wrench size={20} />, title: 'Technical Expertise', desc: 'Deep domain knowledge for all major plastic machinery brands and raw material grades.' },
-                { icon: <Shield size={20} />, title: 'Genuine Spare Parts', desc: 'OEM-quality spare parts sourced directly from top manufacturers.' },
+                { icon: <Palette size={20} />, title: 'Custom Shade R&D', desc: 'Exact colour development tailored to your physical samples, RAL codes, and live market demand.' },
+                { icon: <Zap size={20} />, title: 'Fast Turnaround', desc: 'Quick sample matching, dependable dispatch timelines, and responsive B2B coordination.' },
+                { icon: <FlaskConical size={20} />, title: 'Consistent Dispersion', desc: 'Reliable pigment dispersion and heat stability across household, film, raffia, and engineering grades.' },
+                { icon: <Shield size={20} />, title: 'Trusted Contract Work', desc: 'Experienced team executing Ready Mix Colour contract mixing (theka) directly at customer factories.' },
               ].map((feat, i) => (
                 <div key={i} className="why-feat-row">
                   <div className="why-feat-icon">{feat.icon}</div>
@@ -422,7 +491,7 @@ const Home = () => {
           <div className="why-right">
             <div className="why-image-stack">
               <div className="why-img-main">
-                <img src="/img-banner.jpg" alt="MD TechKanpur plastic machinery" />
+                <img src="/img-banner.jpg" alt="MD TechKanpur masterbatch and polymer solutions" />
               </div>
               <div className="why-floating-badge">
                 <span className="wfb-num">20+</span>
@@ -483,7 +552,7 @@ const Home = () => {
       <section className="cta-strip-section">
         <div className="container cta-strip-inner">
           <div className="cta-strip-text">
-            <h2 className="cta-strip-title">Ready to upgrade your production line?</h2>
+            <h2 className="cta-strip-title">Need custom colours for your production line?</h2>
             <p className="cta-strip-sub">Call us today or visit our office at 526 K, Barra Vishwa Bank, Kanpur.</p>
           </div>
           <div className="cta-strip-actions">
@@ -578,7 +647,7 @@ const Home = () => {
                     name="quote" 
                     rows="4" 
                     required 
-                    placeholder="Describe your experience with our plastic machinery sales, products or support..." 
+                    placeholder="Describe your experience with our masterbatches, raw materials, or contract colour mixing..." 
                     value={reviewForm.quote} 
                     onChange={handleReviewChange}
                     style={{ padding: '0.75rem', borderRadius: 'var(--border-radius-sm)', border: '1px solid var(--border-primary)', background: 'var(--bg-primary)', color: 'var(--text-primary)', resize: 'vertical' }}

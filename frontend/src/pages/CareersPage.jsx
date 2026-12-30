@@ -6,40 +6,40 @@ import './CareersPage.css';
 
 const activeJobs = [
   {
-    id: 'service-engineer',
-    title: 'Machinery Commissioning & AMC Engineer',
-    department: 'Technical Operations',
-    location: 'Kanpur / UP (On-Site & Field)',
+    id: 'color-matching-specialist',
+    title: 'Colour Matching & Masterbatch R&D Specialist',
+    department: 'R&D & Formulation Lab',
+    location: 'Kanpur',
     type: 'Full-Time',
-    experience: '3 - 8 Years',
-    description: 'We are seeking an experienced technical engineer for installing, commissioning, and performing scheduled AMC maintenance checks on single/twin-screw extruders and hydraulic moulding machines.'
+    experience: '2 - 7 Years',
+    description: 'Develop accurate custom colour masterbatches, RAL shade formulations, and filler blends for PP, PE, ABS, and EVA applications matching live market demand.'
   },
   {
-    id: 'plc-specialist',
-    title: 'PLC & Automation Programmer',
-    department: 'Electrical & Panels',
-    location: 'Kanpur Workshop',
+    id: 'production-supervisor',
+    title: 'Contract Mixing (Theka) Supervisor',
+    department: 'Factory Operations',
+    location: 'Kanpur / Client Sites',
     type: 'Full-Time',
     experience: '2 - 6 Years',
-    description: 'Responsible for programming and retrofitting PLC microcomputers (Techmation, Siemens) and optimizing energy-saving servo pump controls on refurbished machinery.'
+    description: 'Oversee on-site Ready Mix Colour blending teams at customer factories, ensuring smooth shifts, shade consistency, and disciplined material handling.'
   },
   {
-    id: 'sales-rep',
-    title: 'Machinery Sales Executive',
-    department: 'Sales & Marketing',
-    location: 'Kanpur / B2B Regional Travel',
+    id: 'qc-lab-analyst',
+    title: 'Quality Control & Polymer Testing Analyst',
+    department: 'Quality Assurance',
+    location: 'Kanpur Lab',
+    type: 'Full-Time',
+    experience: '1 - 5 Years',
+    description: 'Conduct dispersion checks, shade verification, moisture monitoring, and batch quality documentation for color masterbatches and polymer granules.'
+  },
+  {
+    id: 'client-coordinator',
+    title: 'B2B Client & Raw Material Coordinator',
+    department: 'Operations & Accounts',
+    location: 'Kanpur',
     type: 'Full-Time',
     experience: '2 - 5 Years',
-    description: 'Focus on selling plastic extruders, auxiliary loaders/chillers, and spare parts. Developing direct relations with polymer processing and woven sack plants.'
-  },
-  {
-    id: 'cnc-machinist',
-    title: 'CNC Lathe & Milling Machinist',
-    department: 'Spare Parts Fabrication',
-    location: 'Dadanagar Workshop',
-    type: 'Full-Time',
-    experience: '3+ Years',
-    description: 'Precision machining of replacement bimetallic screw elements, customized keyways, and gearbox shafts to support customer spare parts requests.'
+    description: 'Coordinate customer inquiries, sample dispatch, raw material schedules, and ongoing relationships with plastic processing units across Northern India.'
   }
 ];
 
@@ -48,7 +48,7 @@ const CareersPage = () => {
     name: '',
     email: '',
     mobile: '',
-    position: 'service-engineer',
+    position: 'color-matching-specialist',
     experience: '',
     cvLink: '',
     message: ''
@@ -93,15 +93,15 @@ const CareersPage = () => {
     <div className="careers-page-wrapper ani-fade-in">
       <SEO 
         title="Careers & Jobs | MD TechKanpur"
-        description="Join Kanpur's leading team in plastic machinery sales, commissioning, and PLC automation. Apply now for engineering and sales positions."
+        description="Join MD TechKanpur's team in masterbatch R&D, colour matching, quality control, and contract color mixing operations. Apply now."
       />
       {/* Hero Header */}
       <section className="careers-hero">
         <div className="container">
           <span className="section-subtitle">Work With Us</span>
-          <h1 className="careers-hero-title">Build Your Career in Engineering</h1>
+          <h1 className="careers-hero-title">Build Your Career in Polymer R&amp;D</h1>
           <p className="careers-hero-desc">
-            Join Kanpur's leading team in plastic machinery sales and commissioning operations. We provide continuous growth, hands-on training, and a highly professional environment.
+            Join Kanpur's dedicated team in masterbatch colour development, quality testing, and contract color mixing operations. We offer hands-on learning and steady growth.
           </p>
         </div>
       </section>
@@ -247,7 +247,7 @@ const CareersPage = () => {
                         id="message" 
                         name="message" 
                         rows="4" 
-                        placeholder="Describe your previous machinery, electrical, or sales experience..."
+                        placeholder="Describe your previous colour matching, polymer compounding, QC, or operations experience..."
                         value={formData.message}
                         onChange={handleChange}
                       ></textarea>
@@ -280,7 +280,7 @@ const CareersPage = () => {
                         name: '',
                         email: '',
                         mobile: '',
-                        position: 'service-engineer',
+                        position: 'color-matching-specialist',
                         experience: '',
                         cvLink: '',
                         message: ''

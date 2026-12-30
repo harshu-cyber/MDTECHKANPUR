@@ -3,6 +3,7 @@ import { Outlet, useLocation } from 'react-router-dom';
 import Navbar from '../components/Navbar/Navbar';
 import Footer from '../components/Footer/Footer';
 import WhatsAppButton from '../components/WhatsAppButton/WhatsAppButton';
+import PromoPopup from '../components/PromoPopup/PromoPopup';
 
 const ScrollToTop = () => {
   const { pathname } = useLocation();
@@ -29,6 +30,9 @@ const MainLayout = () => {
       
       {/* B2B WhatsApp floating support */}
       <WhatsAppButton />
+
+      {/* Featured Ready Mix Colour Packets Promo Popup */}
+      <PromoPopup />
       
       {/* Footer */}
       <Footer />

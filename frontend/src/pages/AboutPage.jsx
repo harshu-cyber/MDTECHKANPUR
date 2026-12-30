@@ -1,5 +1,5 @@
 import React from 'react';
-import { ShieldCheck, Recycle, Factory, Landmark, Award, Zap, Cpu } from 'lucide-react';
+import { ShieldCheck, Recycle, Layers, Landmark, Award, Zap, FlaskConical } from 'lucide-react';
 import SEO from '../components/SEO/SEO';
 import './AboutPage.css';
 
@@ -8,15 +8,15 @@ const AboutPage = () => {
     <div className="about-page-wrapper ani-fade-in">
       <SEO 
         title="About Us | MD TechKanpur"
-        description="Learn about MD TechKanpur Machinery, Kanpur's leading B2B plastic machinery supplier and AMC partner. Over 20 years of technical excellence."
+        description="Learn about MD TechKanpur, Kanpur's trusted Plastic Color Masterbatch R&D, Engineering Compounds, Raw Material supplier, and Contract Color Mixing (Theka) partner."
       />
       {/* 1. Page Header Hero */}
       <section className="about-hero-section">
         <div className="container">
           <span className="section-subtitle">Corporate Profile</span>
-          <h1 className="about-hero-title">MD TechKanpur Machinery</h1>
+          <h1 className="about-hero-title">MD TechKanpur</h1>
           <p className="about-hero-desc">
-            For over 20 years, we have been providing technical precision, commissioning assistance, and premium sales support for plastic converting machinery across Kanpur and northern India.
+            For over 20 years of combined polymer expertise, we have been delivering colour masterbatch R&amp;D, engineering compounds, raw materials, and contract color mixing (theka) across Kanpur and Northern India.
           </p>
         </div>
       </section>
@@ -27,16 +27,16 @@ const AboutPage = () => {
           <div className="profile-content">
             <h2 className="about-section-title">The Foundation of MD TechKanpur</h2>
             <p className="about-paragraph">
-              MD TechKanpur was established with a singular mission: to elevate the operational efficiency and quality standards of plastic processing units by supplying state-of-the-art machinery, certified technical overhauls, and premium replacement components.
+              MD TechKanpur was established with a singular mission: to elevate the colour consistency, finish quality, and cost efficiency of plastic and rubber manufacturers through dedicated Masterbatch R&amp;D, engineering colour compounds, and dependable raw material supply.
             </p>
             <p className="about-paragraph">
-              Operating from our dedicated technical hubs and parts networks in Dadanagar, Kanpur, we have grown from a specialized technical team into a trusted B2B machinery dealer. Our commitment is rooted in practical mechanical science, robust electric and hydraulic standards, and rapid response times.
+              Operating from Kanpur, Uttar Pradesh, we serve Household, Houseware, Thermoware, Tarpaulin, Raffia, Footwear, Toy, and Engineering plastic units. Alongside custom colour development, our skilled team executes on-site contract color mixing (theka) for consistent Ready Mix Colour output.
             </p>
             
             {/* Executive Quote */}
             <div className="quote-box glass-panel">
               <p className="quote-text">
-                "Our B2B partners don't just buy plastic machinery; they purchase production reliability and technical uptime. We ensure that every refurbished extruder, servo hydraulic press, or spare screw &amp; barrel is calibrated to run at peak capacity with minimum energy consumption."
+                "Our B2B partners don't just order colour masterbatches; they trust us for shade accuracy, batch-to-batch consistency, and dependable production results. Every custom colour and filler formulation is verified for dispersion and thermal performance before delivery."
               </p>
               <span className="quote-author">- Technical Operations Directorate, MD TechKanpur</span>
             </div>
@@ -44,29 +44,29 @@ const AboutPage = () => {
 
           <div className="profile-visuals flex-center">
             <div className="profile-stats-card glass-panel shimmer-bg">
-              <span className="stats-header-title">Technical Competence &amp; Standards</span>
+              <span className="stats-header-title">R&amp;D Competence &amp; Standards</span>
               
               <div className="compliance-row">
-                <Cpu size={20} color="#c9a227" />
+                <FlaskConical size={20} color="#c9a227" />
                 <div>
-                  <span className="compliance-name">Servo Hydraulic Tuning</span>
-                  <span className="compliance-desc">Retrofitting and optimization for up to 50% power savings.</span>
+                  <span className="compliance-name">Custom Shade Development</span>
+                  <span className="compliance-desc">Accurate colour matching against physical samples, RAL codes, and market trends.</span>
                 </div>
               </div>
 
               <div className="compliance-row">
                 <Award size={20} color="#e6b933" />
                 <div>
-                  <span className="compliance-name">15-Point Diagnostic QC</span>
-                  <span className="compliance-desc">Rigorous checks covering barrel straightness, pressure limits, and PLC response.</span>
+                  <span className="compliance-name">Batch Dispersion &amp; Heat QC</span>
+                  <span className="compliance-desc">Checking pigment dispersion, opacity, thermal stability, and carrier compatibility.</span>
                 </div>
               </div>
 
               <div className="compliance-row">
                 <ShieldCheck size={20} color="#25d366" />
                 <div>
-                  <span className="compliance-name">OEM-Quality Replacement Spares</span>
-                  <span className="compliance-desc">Supplying precision screws, barrels, and heaters directly from top-tier makers.</span>
+                  <span className="compliance-name">Consistent Raw Material Supply</span>
+                  <span className="compliance-desc">Clean PP, PE, LDPE, HDPE, ABS &amp; PET granules sourced from dependable channels.</span>
                 </div>
               </div>
             </div>
@@ -81,33 +81,33 @@ const AboutPage = () => {
             <span className="section-subtitle">Operational Creed</span>
             <h2 className="section-title">Our Corporate Pillars</h2>
             <p className="section-desc">
-              How we drive continuous value, engineering research, and long-term customer partnerships.
+              How we drive continuous value, colour research, and long-term customer partnerships.
             </p>
           </div>
 
           <div className="grid-4 pillars-grid">
             <div className="pillar-card glass-panel">
-              <div className="pillar-icon"><Factory size={24} /></div>
-              <h3 className="pillar-title">Technical Integrity</h3>
-              <p className="pillar-desc">Factory-grade testing and AMC calibration programs configured to extend machine lifespan and ensure precise output controls.</p>
+              <div className="pillar-icon"><Layers size={24} /></div>
+              <h3 className="pillar-title">Formulation Integrity</h3>
+              <p className="pillar-desc">Reliable pigment and filler loading standards configured for clean dispersion, vibrant finish, and consistent production output.</p>
             </div>
 
             <div className="pillar-card glass-panel">
               <div className="pillar-icon"><Zap size={24} /></div>
-              <h3 className="pillar-title">Commissioning Support</h3>
-              <p className="pillar-desc">Expert on-site installation and machinery commissioning support to ensure smooth production startups.</p>
+              <h3 className="pillar-title">Contract Mixing (Theka)</h3>
+              <p className="pillar-desc">Skilled on-site Ready Mix Colour teams supporting factories with steady shift-wise quality and smooth shade transitions.</p>
             </div>
 
             <div className="pillar-card glass-panel">
               <div className="pillar-icon"><Recycle size={24} /></div>
-              <h3 className="pillar-title">Eco-Efficiency Support</h3>
-              <p className="pillar-desc">Modifying screws and tuning thermal profiles to help processors extrude eco-friendly biodegradable PLA compounds seamlessly.</p>
+              <h3 className="pillar-title">Eco-Efficient Blends</h3>
+              <p className="pillar-desc">Developing masterbatches and additive blends compatible with recycled polymers and modern sustainable plastic requirements.</p>
             </div>
 
             <div className="pillar-card glass-panel">
               <div className="pillar-icon"><Landmark size={24} /></div>
-              <h3 className="pillar-title">Dealer Transparency</h3>
-              <p className="pillar-desc">Honoring prompt shipping timelines on replacement spares, fair AMC terms, and offering certified warranty on all machinery deals.</p>
+              <h3 className="pillar-title">Transparent Partnership</h3>
+              <p className="pillar-desc">Fair pricing, dependable raw material schedules, honest quality testing, and prompt customer communication.</p>
             </div>
           </div>
         </div>
@@ -120,16 +120,16 @@ const AboutPage = () => {
           <div className="green-content glass-panel">
             <div className="green-badge">
               <Recycle size={14} />
-              <span>Bio-Polymer Machinery Tuning</span>
+              <span>Sustainable Polymer Formulations</span>
             </div>
-            <h2 className="green-title">Engineering for Circular Economics</h2>
+            <h2 className="green-title">Developing for Circular Economics</h2>
             <p className="green-desc">
-              MD TechKanpur is actively modifying machine designs and screw profiles to process starch-based and PLA-based biodegradable polymer compounds. We assist bag-converters, straw-makers, and thermoformers to conform to plastic pollution bans and ecological mandates.
+              MD TechKanpur actively develops colour masterbatches and additive formulations compatible with recycled polyolefins and bio-polymer compounds — helping converters meet evolving quality and sustainability standards.
             </p>
             <ul className="green-bullets">
-              <li>Custom screw flight geometry adjustments to process biodegradable resins conforming to ASTM D6400 / EN 13432.</li>
-              <li>Low-shear barrel designs that prevent material overheating, avoiding early thermal degradation of organic polymer chains.</li>
-              <li>Integration of high-precision volumetric and gravimetric dosing units to control recycled blends accurately.</li>
+              <li>Compatible carrier systems tailored for recycled PP, LDPE, and HDPE blends.</li>
+              <li>Low-dosage, high-strength pigment formulations that reduce additive waste per batch.</li>
+              <li>RoHS and REACH compliant colour options available for export-oriented applications.</li>
             </ul>
           </div>
         </div>

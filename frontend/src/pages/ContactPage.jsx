@@ -77,7 +77,7 @@ const ContactPage = () => {
     <div className="contact-page-wrapper ani-fade-in">
       <SEO 
         title="Contact Us | MD TechKanpur"
-        description="Get in touch with MD TechKanpur for plastic machinery sales, spare parts, installation, commissioning, and AMC inquiries. Fast technical response."
+        description="Get in touch with MD TechKanpur for plastic color masterbatches, filler masterbatches, engineering compounds, raw materials, and contract color mixing (theka) inquiries."
       />
 
       {/* Hero */}
@@ -86,7 +86,7 @@ const ContactPage = () => {
           <span className="section-subtitle">Get In Touch</span>
           <h1 className="contact-hero-title">Contact MD TechKanpur</h1>
           <p className="contact-hero-desc">
-            Looking to buy plastic machinery or need spare parts? Our team is here to help.
+            Looking for custom masterbatch colours, raw material granules, or contract color mixing (theka)? Our team is here to help.
             Call us directly at <strong style={{color:'#c9a227'}}>7499645819</strong> or fill in the form below.
           </p>
         </div>
@@ -127,15 +127,15 @@ const ContactPage = () => {
               <div className="info-icon-wrapper"><Clock size={20} /></div>
               <div>
                 <span className="info-card-label">Our Commitment</span>
-                <p className="info-card-value">Machine quotes: same day<br />Spare parts availability: immediate<br />Delivery: fast & reliable</p>
+                <p className="info-card-value">Quotations: same day<br />Custom shade matching: rapid turnaround<br />Delivery: fast &amp; reliable</p>
               </div>
             </div>
 
             {/* Trust Badges */}
             <div className="trust-strip glass-panel">
-              <span className="trust-badge">Machinery Sales</span>
-              <span className="trust-badge">AMC Available</span>
-              <span className="trust-badge">Genuine Parts</span>
+              <span className="trust-badge">Masterbatch R&amp;D</span>
+              <span className="trust-badge">Custom Colours</span>
+              <span className="trust-badge">Theka Work</span>
               <span className="trust-badge">Fast Response</span>
             </div>
           </div>
@@ -206,40 +206,41 @@ const ContactPage = () => {
 
               <div className="form-row">
                 <div className={`form-group ${errors.productId ? 'has-error' : ''}`}>
-                  <label htmlFor="productId">Product / Spares Required *</label>
+                  <label htmlFor="productId">Product / Solution Required *</label>
                   <select id="productId" name="productId" value={form.productId} onChange={handleChange}>
                     <option value="">— Select Requirement —</option>
-                    <option value="extruder-new">Plastic Extruder (New)</option>
-                    <option value="extruder-used">Plastic Extruder (Refurbished)</option>
-                    <option value="injection-new">Injection Moulding Machine (New)</option>
-                    <option value="injection-used">Injection Moulding Machine (Used)</option>
-                    <option value="auxiliary">Auxiliary Equipment</option>
-                    <option value="spare-parts">Spare Parts</option>
-                    <option value="raw-material">Raw Material / Granules</option>
-                    <option value="other">Other / Custom Requirement</option>
+                    <option value="ready-mix-colour-packet">Ready Mix Colour Packet (1 kg / 25 kg Polymer)</option>
+                    <option value="color-masterbatch">Plastic Color Masterbatch</option>
+                    <option value="filler-masterbatch">Calcium Carbonate Filler Masterbatch</option>
+                    <option value="engineering-compounds">Engineering Color Compounds</option>
+                    <option value="specialty-masterbatch">Pearl, Fluorescent &amp; Marble MB</option>
+                    <option value="rubber-toy-colours">Rubber, Shoe Sole &amp; Toy Colours</option>
+                    <option value="contract-color-mixing">Contract Color Mixing (Theka)</option>
+                    <option value="polymer-granules-raw">Raw Material / Granules</option>
+                    <option value="other">Other / Custom Colour Requirement</option>
                   </select>
                   {errors.productId && <span className="error-msg">{errors.productId}</span>}
                 </div>
                 <div className="form-group">
-                  <label htmlFor="annualVolume">Budget Range</label>
+                  <label htmlFor="annualVolume">Order Volume / Quantity</label>
                   <select id="annualVolume" name="annualVolume" value={form.annualVolume} onChange={handleChange}>
-                    <option value="">— Select Budget —</option>
-                    <option value="small">Under ₹1 Lakh</option>
-                    <option value="medium">₹1 – 5 Lakh</option>
-                    <option value="large">₹5 – 20 Lakh</option>
-                    <option value="xlarge">Above ₹20 Lakh</option>
+                    <option value="">— Select Quantity —</option>
+                    <option value="sample">Trial / Sample Batch</option>
+                    <option value="small">Under 500 kg / month</option>
+                    <option value="medium">500 kg – 2 Ton / month</option>
+                    <option value="large">Above 2 Ton / month</option>
                   </select>
                 </div>
               </div>
 
               <div className="form-group">
-                <label htmlFor="processingMethod">Machine Type / Current Equipment</label>
-                <input id="processingMethod" name="processingMethod" type="text" placeholder="e.g. 80-ton injection moulding, 45mm extruder, pipe line..." value={form.processingMethod} onChange={handleChange} />
+                <label htmlFor="processingMethod">Application / Polymer Base</label>
+                <input id="processingMethod" name="processingMethod" type="text" placeholder="e.g. PP household buckets, LDPE film bags, ABS parts, EVA shoe sole..." value={form.processingMethod} onChange={handleChange} />
               </div>
 
               <div className={`form-group ${errors.message ? 'has-error' : ''}`}>
                 <label htmlFor="message">Describe Your Requirement *</label>
-                <textarea id="message" name="message" rows="5" placeholder="e.g. Need to buy a 100-ton injection moulding machine. Or: Looking for a new single-screw extruder for pipe making..." value={form.message} onChange={handleChange}></textarea>
+                <textarea id="message" name="message" rows="5" placeholder="e.g. Need custom royal blue PP color masterbatch with 2% dosage. Or: Inquiry for Ready Mix Colour contract work (theka) at our factory..." value={form.message} onChange={handleChange}></textarea>
                 {errors.message && <span className="error-msg">{errors.message}</span>}
               </div>
 

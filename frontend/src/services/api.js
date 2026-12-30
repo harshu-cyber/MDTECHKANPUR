@@ -59,9 +59,9 @@ export const submitApplication = async (applicationData) => {
  * @returns {string} - WhatsApp URL with pre-filled message
  */
 export const generateWhatsAppLink = ({ productName, companyName, contactName }) => {
-  const phone = '919876543210'; // MD TechKanpur Sales Desk
+  const phone = '917499645819'; // MD TechKanpur Inquiry Desk
   const message = encodeURIComponent(
-    `Hello MD TechKanpur,\n\nI am ${contactName} from ${companyName}. I am interested in your ${productName || 'polymer masterbatch products'}.\n\nPlease connect me with a technical sales representative for commercial pricing and sample availability.\n\nThank you.`
+    `Hello MD TechKanpur,\n\nI am ${contactName} from ${companyName}. I am interested in your ${productName || 'polymer masterbatch products'}.\n\nPlease connect me with your team for pricing and sample availability.\n\nThank you.`
   );
   return `https://wa.me/${phone}?text=${message}`;
 };

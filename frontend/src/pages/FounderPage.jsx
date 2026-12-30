@@ -24,7 +24,7 @@ const FounderPage = () => {
     <div className="founder-page-wrapper ani-fade-in">
       <SEO 
         title="Founder & Leadership | MD TechKanpur"
-        description="Meet Ajay Kumar Srivastava, Founder of MD TechKanpur. With over 20 years of experience in the polymer and plastic machinery industry in Northern India."
+        description="Meet Ajay Kumar Srivastava, Founder of MD TechKanpur. Specialist in plastic color masterbatches, engineering compounds, rubber colours, and contract color mixing (theka) in Northern India."
       />
       {/* 1. Executive Hero Header */}
       <section className="founder-hero-section">
@@ -32,7 +32,7 @@ const FounderPage = () => {
           <span className="section-subtitle">Leadership & Vision</span>
           <h1 className="founder-hero-title">Our Founder's Vision</h1>
           <p className="founder-hero-desc">
-            Driving mechanical innovation, operational sincerity, and dedicated B2B machinery partnership across Kanpur and Northern India.
+            Driving colour innovation, operational sincerity, and trusted B2B polymer partnerships across Kanpur and Northern India.
           </p>
         </div>
       </section>
@@ -83,18 +83,18 @@ const FounderPage = () => {
               <h2 className="founder-message-heading">Sincerity, Quality &amp; Unmatched Reliability</h2>
 
               <div className="executive-quote">
-                "Our industrial partners do not just buy machinery; they invest in uptime, production reliability, and operational trust. At MD TechKanpur, we calibrate every single screw, barrel, and servo-hydraulic system to ensure peak performance with minimum energy consumption."
+                "Our industrial partners do not just order masterbatches; they invest in shade consistency, reliable dispersion, and operational trust. At MD TechKanpur, every colour development, filler blend, and contract mixing batch is delivered with complete sincerity."
               </div>
 
               <div className="founder-narrative">
                 <p>
-                  Established and led by <strong>Ajay Kumar Srivastava</strong>, MD TechKanpur represents a commitment to technical precision and transparent B2B partnership. With over 17 years of extensive business development, sales leadership, and customer relationship experience in the industrial hub of Kanpur, Ajay has built MD TechKanpur on the foundation of practical mechanical excellence and genuine, fast delivery.
+                  Established and led by <strong>Ajay Kumar Srivastava</strong>, MD TechKanpur represents a commitment to colour precision and transparent B2B partnership. With over 17 years of extensive business development, leadership, and customer relationship experience in the industrial hub of Kanpur, Ajay has built MD TechKanpur on the foundation of practical polymer expertise and genuine, timely delivery.
                 </p>
                 <p>
-                  Having graduated from the prestigious <strong>CSJM University, Kanpur</strong>, Ajay has dedicated his professional career to bridging the gap between top-tier machinery manufacturers and regional plastic converters. He has spent his entire career in regional sales management and distribution operations, mastering lead qualification, logistics, and proven customer service standards.
+                  Having graduated from the prestigious <strong>CSJM University, Kanpur</strong>, Ajay has dedicated his professional career to serving regional plastic converters with strong client relationships, logistics reliability, and honest business standards.
                 </p>
                 <p>
-                  Under his leadership, MD TechKanpur has evolved into a prominent dealer of high-performance plastic extruders, servo-driven injection moulding systems, raw material masterbatches, and precision auxiliary spares — serving clients across Northern India with unmatched speed and reliability.
+                  Under his leadership, MD TechKanpur specializes in Plastic Color Masterbatches, Filler Masterbatches, Engineering Color Compounds, Rubber &amp; Toy Colours, Raw Material Granules, and on-site contract color mixing (theka) — serving clients across Northern India with unmatched speed and consistency.
                 </p>
               </div>
             </div>
@@ -112,7 +112,7 @@ const FounderPage = () => {
                   <span className="timeline-year">2022 – Present</span>
                   <h4 className="timeline-title">Founding MD TechKanpur</h4>
                   <p className="timeline-desc">
-                    Established MD TechKanpur as the premier single-point hub for Plastic Extruders, Injection Moulding Machinery, genuine replacement parts, and high-quality raw material masterbatches across Northern India. Built Kanpur's most trusted machinery sales and supply network.
+                    Established MD TechKanpur as a trusted single-point hub for Plastic Color Masterbatches, Filler Masterbatches, Engineering Compounds, Rubber Colours, raw materials, and contract color mixing (theka) across Northern India.
                   </p>
                 </div>
 
@@ -157,7 +157,7 @@ const FounderPage = () => {
             <span className="section-subtitle">Operational Creed</span>
             <h2 className="section-title">Founder's Core Values</h2>
             <p className="section-desc">
-              The fundamental principles that guide every deal, machine delivery, and long-term client contract under Ajay's leadership.
+              The fundamental principles that guide every custom colour formulation, supply delivery, and long-term client contract under Ajay's leadership.
             </p>
           </div>
 
@@ -170,7 +170,7 @@ const FounderPage = () => {
               </div>
               <h3 className="value-title">Sincerity &amp; Honesty</h3>
               <p className="value-desc">
-                Believing that trust is the ultimate B2B currency. We guarantee absolute transparency in pricing, machinery condition reports, and AMC contract terms.
+                Believing that trust is the ultimate B2B currency. We guarantee absolute transparency in pricing, colour quality, and contract mixing terms.
               </p>
             </div>
 
@@ -181,7 +181,7 @@ const FounderPage = () => {
               </div>
               <h3 className="value-title">Affinity to Improve</h3>
               <p className="value-desc">
-                Actively learning and adapting to the latest technical trends, including energy-efficient servo retrofits, bio-polymer screw flight tunings, and PLC modernizations.
+                Actively developing new shades, improving pigment dispersion, and adapting formulations to evolving market demand and eco-friendly polymers.
               </p>
             </div>
 
@@ -191,7 +191,7 @@ const FounderPage = () => {
               </div>
               <h3 className="value-title">Customer First</h3>
               <p className="value-desc">
-                Treating every client requirement as our top priority. We ensure fast quotation response, smooth delivery coordination, and genuine after-sales support.
+                Treating every client requirement as our top priority. We ensure fast quotation response, smooth delivery coordination, and responsive support.
               </p>
             </div>
 
@@ -202,7 +202,7 @@ const FounderPage = () => {
               </div>
               <h3 className="value-title">B2B Commitment</h3>
               <p className="value-desc">
-                Going the extra mile to source rare screw designs, optimize thermal control layouts, and secure maximum production uptime for your manufacturing plant.
+                Going the extra mile to match rare custom shades, maintain steady raw material availability, and ensure reliable production output for your factory.
               </p>
             </div>
 
@@ -345,12 +345,12 @@ const FounderPage = () => {
             </div>
             <h2 className="cta-box-title">Direct Consultation with the Founder</h2>
             <p className="cta-box-desc">
-              Have questions regarding plastic extruders, injection moulding machinery, raw material masterbatches, or custom machinery requirements? Discuss your B2B needs directly with Ajay Kumar Srivastava.
+              Have questions regarding plastic color masterbatches, filler masterbatches, engineering compounds, raw materials, or contract color mixing (theka)? Discuss your B2B needs directly with Ajay Kumar Srivastava.
             </p>
 
             <div className="cta-btn-group">
               <a
-                href="https://wa.me/917499645819?text=Hello%20Ajay%20ji%2C%20I%20want%20to%20discuss%20a%20plastic%20machinery%20requirement%20for%20my%20factory."
+                href="https://wa.me/917499645819?text=Hello%20Ajay%20ji%2C%20I%20want%20to%20discuss%20masterbatch%20colours%20or%20contract%20color%20mixing%20for%20my%20factory."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn btn-primary"

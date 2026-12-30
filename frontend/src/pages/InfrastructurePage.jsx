@@ -1,72 +1,72 @@
 import React from 'react';
-import { Cpu, ShieldCheck, Wrench, Shield, Zap, Settings } from 'lucide-react';
+import { Palette, ShieldCheck, FlaskConical, Package, Zap } from 'lucide-react';
 import SEO from '../components/SEO/SEO';
 import './InfrastructurePage.css';
 
-const machines = [
+const facilities = [
   {
-    id: 'refurbishing-workshop',
-    name: 'Machinery Refurbishing & Diagnostics Workshop',
+    id: 'color-matching-lab',
+    name: 'Colour Matching & Shade R&D Lab',
     specs: [
-      'Overhaul Capacity: Up to 10 heavy machines simultaneously',
-      'Lifting Support: Dual 10-Ton overhead gantry cranes',
-      'Diagnostic Gear: Hydraulic load cells & flow sensors',
-      'Temperature Monitors: Multi-channel infrared thermal trackers',
-      'Machine Covered: Single & twin screw extruders, heavy hydraulic presses'
+      'Matching Capability: Custom shade development from physical samples & RAL codes',
+      'Sectors Served: Household, Houseware, Thermoware, Tarpaulin, Raffia & Toys',
+      'Special Effects: Pearl, fluorescent, marble, metallic & solid masterbatch shades',
+      'Light Booth Review: Visual verification under daylight & indoor light conditions',
+      'Turnaround: Rapid sample batch trials tailored to live market demand'
     ],
-    desc: 'The heart of our mechanical engineering facility — a heavy-duty workshop equipped with specialized tools, cranes, and diagnostic equipment to overhaul and test pre-owned plastic machinery.',
-    icon: Wrench
+    desc: 'The heart of our R&D capabilities — focused on developing vibrant, accurate, and repeatable custom shades matching your exact polymer base and end-product finish.',
+    icon: Palette
   },
   {
-    id: 'spare-warehouse',
-    name: 'Precision Spare Parts Warehouse',
+    id: 'raw-material-warehouse',
+    name: 'Masterbatch & Raw Material Warehouse',
     specs: [
-      'Storage Area: 8,000 sq. ft. high-rack inventory system',
-      'Key Spares: Screws, barrels, heaters, thermocouples, gearboxes',
-      'Material Grades: Nitrided 38CrMoAlA & premium bimetallic alloys',
-      'Custom Processing: Quick cut & keyway milling on-site',
-      'Turnaround: Ready-stock shipping within 24 hours across UP'
+      'Inventory Range: Color MB, Filler MB, Engineering Compounds & Virgin/Recycled Granules',
+      'Polymer Grades: PP (Homo & Co), LDPE, LLDPE, HDPE, ABS, PET & EVA',
+      'Packaging: Moisture-proof 25 kg laminated sacks & bulk lot storage',
+      'Storage Standards: Clean, dry, segregated racking to avoid contamination',
+      'Dispatch: Reliable turnaround across Kanpur and Northern India'
     ],
-    desc: 'We house a massive inventory of replacement components for injection moulding and extrusion systems. This enables us to dispatch essential parts instantly, minimizing expensive down-time for our B2B clients.',
-    icon: Settings
+    desc: 'We maintain organized, moisture-protected stock of standard carrier resins, filler masterbatches, and repeat customer shades to ensure steady supply without production delays.',
+    icon: Package
   },
   {
-    id: 'plc-lab',
-    name: 'Electrical & PLC Automation Lab',
+    id: 'formulation-testing',
+    name: 'Dispersion & Formulation Testing Unit',
     specs: [
-      'Automation Systems: Techmation, Siemens S7, Delta, Gefran',
-      'Calibration: PID temperature auto-tuning controllers',
-      'Retrofitting: Upgrading manual contactor systems to solid-state & PLC',
-      'Servo Systems: Commissioning Phase and KEB energy-saving servo drives',
-      'Software Testing: Custom ladder logic programming and debugging simulator'
+      'Focus Area: Uniform pigment dispersion and filter-test consistency',
+      'Carrier Compatibility: Matched melt behaviour for clean film & moulding output',
+      'Filler Validation: Calcium carbonate loading balance for strength & opacity',
+      'Dosage Optimization: Calibrating 1% – 4% let-down ratios for cost efficiency',
+      'Batch Logging: Formula records archived for exact repeat orders'
     ],
-    desc: 'Our specialized electrical engineering lab handles PLC panel building, micro-controller programming, parameter backup, and servo-pump speed profiling to maximize production efficiency.',
-    icon: Cpu
+    desc: 'Proper dispersion eliminates streaks, specking, and colour drift. Every formulation is checked for smooth melt distribution and consistent performance across applications.',
+    icon: FlaskConical
   },
   {
-    id: 'laser-calibration',
-    name: 'Laser Alignment & Calibration Bay',
+    id: 'thermal-uv-qc',
+    name: 'Thermal Stability & Light-Fastness Checks',
     specs: [
-      'Equipment Type: Double-axis high-accuracy laser aligner',
-      'Tolerance Limit: Parallelism deviation within 0.02 mm/meter',
-      'Barrel Mapping: Checking internal wear, ovality, and bending deviations',
-      'Vibration Tracking: Multi-channel FFT acceleration sensors',
-      'Testing Frequency: Performed on every screw overhaul and frame setup'
+      'Heat Resistance: Verifying colour integrity across 180°C to 320°C ranges',
+      'Outdoor Grades: UV-stabilized formulations for tarpaulin, raffia & piping',
+      'Migration Check: Non-bleeding pigment verification for rubber & footwear soles',
+      'Shade Tolerance: Strict comparison against master sample standards',
+      'Compliance Options: RoHS & REACH aligned colour systems on request'
     ],
-    desc: 'Misaligned barrels lead to rapid screw wear and higher motor torque load. We utilize precision laser calibration trackers to ensure perfect coaxial alignment of gearbox, screw, and barrel.',
+    desc: 'High-heat moulding and outdoor applications demand pigments that retain brilliance without fading or migrating. We validate thermal and weather stability before bulk approval.',
     icon: Zap
   },
   {
-    id: 'qc-testing',
-    name: 'Quality Control & Operational Load Bay',
+    id: 'contract-operations-desk',
+    name: 'Contract Colour Mixing (Theka) Coordination',
     specs: [
-      'Load Testing: 48-hour continuous cycle no-load simulator',
-      'Thermal Mapping: Heater band load audit and temperature PID checks',
-      'Hydraulic Audit: Verification of cycle pressure consistency (up to 200 Bar)',
-      'Verification Standard: Conformance to Indian & ISO machinery safety codes',
-      'Audit Release: Comprehensive 15-Point QC certificate generated per machine'
+      'Operating Model: On-site Ready Mix Colour work at customer factories',
+      'Skilled Team: Trained colour specialists supervising shift-wise mixing',
+      'Consistency Focus: Shade tracking across bulk runs and repeat batches',
+      'Applications: Household, Houseware, Thermoware, Rubber & Packaging units',
+      'Support: Direct coordination with MD TechKanpur leadership'
     ],
-    desc: 'Every machine undergoes intense pressure and load trials before delivery. This ensures that when the machine arrives at your factory floor, it starts up smoothly with zero commissioning delays.',
+    desc: 'Our contract operations desk manages on-site Ready Mix Colour teams deployed across client factories — ensuring steady output, accurate shade matching, and disciplined handling.',
     icon: ShieldCheck
   }
 ];
@@ -75,17 +75,17 @@ const InfrastructurePage = () => {
   return (
     <div className="infrastructure-page-wrapper ani-fade-in">
       <SEO 
-        title="Infrastructure & Workshop | MD TechKanpur"
-        description="Explore our 20,000 sq. ft. technical campus in Dadanagar, Kanpur featuring heavy machinery overhauling bays, PLC automation labs, and spare parts warehousing."
+        title="R&D & Quality Infrastructure | MD TechKanpur"
+        description="Explore MD TechKanpur's colour matching lab, dispersion testing, thermal QC, and raw material warehousing supporting masterbatches and contract color mixing (theka) in Kanpur."
       />
 
       {/* Hero */}
       <section className="infra-hero">
         <div className="container">
-          <span className="section-subtitle">Workshop & Technical Facilities</span>
-          <h1 className="infra-hero-title">Technical Support &amp; Workshop Infrastructure</h1>
+          <span className="section-subtitle">R&amp;D &amp; Quality Capabilities</span>
+          <h1 className="infra-hero-title">Colour Lab &amp; Quality Infrastructure</h1>
           <p className="infra-hero-desc">
-            Our Dadanagar, Kanpur technical campus features over 20,000 sq. ft. of heavy-duty testing bays, diagnostic workshops, electrical programming labs, and massive spare parts warehousing spaces.
+            From custom shade development and dispersion validation to moisture-controlled raw material storage and contract mixing coordination — built for consistent polymer colour performance.
           </p>
         </div>
       </section>
@@ -94,51 +94,51 @@ const InfrastructurePage = () => {
       <section className="infra-overview-section">
         <div className="container overview-grid glass-panel">
           <div className="overview-stat">
-            <span className="ov-number">20,000+</span>
-            <span className="ov-label">Sq. Ft. Technical Campus</span>
+            <span className="ov-number">20+</span>
+            <span className="ov-label">Years Industry Experience</span>
           </div>
           <div className="overview-stat">
-            <span className="ov-number">5</span>
-            <span className="ov-label">Specialized Overhauling Bays</span>
+            <span className="ov-number">1,200+</span>
+            <span className="ov-label">Custom Shades Developed</span>
           </div>
           <div className="overview-stat">
-            <span className="ov-number">1,500+</span>
-            <span className="ov-label">Machines Sold &amp; Delivered</span>
+            <span className="ov-number">500+</span>
+            <span className="ov-label">Satisfied B2B Clients</span>
           </div>
           <div className="overview-stat">
             <span className="ov-number">100%</span>
-            <span className="ov-label">15-Point QC Validation Done</span>
+            <span className="ov-label">Batch Shade Verification</span>
           </div>
         </div>
       </section>
 
-      {/* Machinery Showcase */}
+      {/* Facilities Showcase */}
       <section className="section">
         <div className="container">
           <div className="section-header">
-            <span className="section-subtitle">Technical Workshop</span>
-            <h2 className="section-title">Technical Support Facilities</h2>
+            <span className="section-subtitle">Capabilities &amp; Facilities</span>
+            <h2 className="section-title">R&amp;D &amp; Quality Control Setup</h2>
             <p className="section-desc">
-              State-of-the-art diagnostic tools, calibration lasers, heavy machinery overhauling bays, and deep inventory storage to cover all plastic processing units.
+              Dedicated colour matching, formulation testing, storage discipline, and on-site contract mixing coordination to support plastic and rubber manufacturers across Northern India.
             </p>
           </div>
 
           <div className="machines-grid">
-            {machines.map((machine, idx) => {
-              const Icon = machine.icon;
+            {facilities.map((item, idx) => {
+              const Icon = item.icon;
               return (
-                <div key={machine.id} className={`machine-card glass-panel ${idx % 2 === 0 ? '' : 'card-reversed'}`}>
+                <div key={item.id} className={`machine-card glass-panel ${idx % 2 === 0 ? '' : 'card-reversed'}`}>
                   <div className="machine-meta">
                     <div className="machine-icon-wrapper">
                       <Icon size={26} />
                     </div>
                     <div className="machine-header">
-                      <h3 className="machine-name">{machine.name}</h3>
-                      <p className="machine-desc">{machine.desc}</p>
+                      <h3 className="machine-name">{item.name}</h3>
+                      <p className="machine-desc">{item.desc}</p>
                     </div>
                   </div>
                   <div className="machine-specs-list">
-                    {machine.specs.map((spec, i) => (
+                    {item.specs.map((spec, i) => (
                       <div key={i} className="machine-spec-row">
                         <span className="spec-dot"></span>
                         <span>{spec}</span>
@@ -157,18 +157,18 @@ const InfrastructurePage = () => {
         <div className="container">
           <div className="section-header">
             <span className="section-subtitle">Quality Assurance</span>
-            <h2 className="section-title">Zero-Defect 5-Stage Machinery Validation</h2>
+            <h2 className="section-title">5-Stage Colour &amp; Batch Validation</h2>
             <p className="section-desc">
-              Every sold machine passes through a strict 5-stage diagnostic and run-test protocol before shipping to the client — ensuring maximum commissioning speed.
+              Every custom masterbatch shade and production lot follows a disciplined 5-stage check before approval and dispatch — ensuring reliable consistency in your products.
             </p>
           </div>
           <div className="qc-stages-timeline">
             {[
-              { step: '01', title: 'Electrical & PLC Safety Audit', desc: 'Verify insulation values, safety interlocks, contactor functions, and load profiles on heating zones.' },
-              { step: '02', title: 'Hydraulic & Pressure Stability', desc: 'Test hydraulic pump displacement curves, monitor proportional valves, and audit system pressure up to 200 Bar.' },
-              { step: '03', title: 'Barrel & Screw Laser Alignment', desc: 'Perform double-axis laser measurement mapping to confirm coaxial alignment of motor, gearbox, screw, and barrel.' },
-              { step: '04', title: 'No-Load Simulation (48 Hrs)', desc: 'Run the machine continuously under simulated automatic cycles to check temperature stability, lubrication, and vibration levels.' },
-              { step: '05', title: 'Trial Extrusion Run & Release', desc: 'Execute a test production trial with raw polymer granules. Release detailed 15-Point QC Certificate before packing and dispatch.' },
+              { step: '01', title: 'Sample & Polymer Analysis', desc: 'Review the target physical shade or RAL code alongside the customer’s carrier resin and end-use requirement.' },
+              { step: '02', title: 'Pigment & Additive Formulation', desc: 'Select suitable high-strength pigments, fillers, and stabilizers matched to processing temperature and opacity targets.' },
+              { step: '03', title: 'Trial Blending & Dispersion Check', desc: 'Run sample batch checks to verify uniform colour distribution with zero specking, streaks, or pinholes.' },
+              { step: '04', title: 'Shade & Thermal Verification', desc: 'Compare sample output against master standard under lighting review and verify thermal/light-fastness performance.' },
+              { step: '05', title: 'Batch Record & Dispatch', desc: 'Archive exact formulation specs for future repeat orders and pack moisture-protected 25 kg bags for timely dispatch.' },
             ].map((stage) => (
               <div key={stage.step} className="qc-stage-item glass-panel">
                 <span className="qc-step-badge">{stage.step}</span>
